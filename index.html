@@ -394,7 +394,13 @@
       max-width: 960px;
       margin: 0 auto;
       display: flex;
-      gap: 10px;
+      gap: 8px;
+    }
+
+    .bottom-inner .btn {
+      padding: 12px 8px;
+      font-size: 13.5px;
+      white-space: nowrap;
     }
 
     .btn-primary {
@@ -608,7 +614,11 @@
             <option value="사업 설명·수수료 상담">사업 설명·수수료 상담</option>
           </select>
         </div>
-        <button class="btn btn-primary" style="width:100%;" onclick="copyApply()">📝 지원 문구 만들기 (길게 눌러 복사 후 문자/카톡 전송)</button>
+        <button class="btn btn-primary" style="width:100%;" onclick="sendSms()">📩 입력 내용으로 바로 문자 보내기</button>
+        <div style="display:flex;gap:8px;margin-top:8px;">
+          <button type="button" class="btn btn-outline" style="flex:1;font-size:13.5px;padding:11px 10px;" onclick="copyApply()">📝 문구만 만들기</button>
+          <a class="btn" style="flex:1;background:#fee500;color:#191919;font-size:13.5px;padding:11px 10px;" href="https://pf.kakao.com/_cuslxj" target="_blank" rel="noopener">💬 카톡 채널 문의</a>
+        </div>
         <div class="copy-result" id="copyResult" style="user-select:text;-webkit-user-select:text;"></div>
       </div>
     </section>
@@ -636,11 +646,25 @@
       document.getElementById('modalImg').src = src;
       document.getElementById('modal').classList.add('open');
     }
-    function copyApply() {
+    function buildMsg() {
       const name = document.getElementById('name').value.trim() || '(성함)';
       const phone = document.getElementById('phone').value.trim() || '(연락처)';
       const type = document.getElementById('type').value;
-      const msg = `[꿈잇다 GA 사업자 모집 상담 신청]\n성함: ${name}\n연락처: ${phone}\n희망: ${type}`;
+      return `[꿈잇다 GA 사업자 모집 상담 신청]\n성함: ${name}\n연락처: ${phone}\n희망: ${type}`;
+    }
+    function sendSms() {
+      const msg = buildMsg();
+      const box = document.getElementById('copyResult');
+      box.style.display = 'block';
+      box.innerHTML = '<div style="font-weight:700;margin-bottom:6px;">문자 앱이 안 열리면 아래 버튼을 누르거나 문구를 복사해 010-4646-8014로 보내주세요:</div><a class="btn btn-primary" style="width:100%;margin-bottom:8px;font-size:14px;padding:11px;" href="sms:01046468014?body=' + encodeURIComponent(msg) + '">📩 문자 앱 열기 (010-4646-8014)</a><pre style="white-space:pre-wrap;font-family:inherit;background:#fff;padding:10px;border-radius:8px;border:1px solid #cce3d8;user-select:all;-webkit-user-select:all;">' + msg + '</pre>';
+      const a = document.createElement('a');
+      a.href = 'sms:01046468014?body=' + encodeURIComponent(msg);
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+    }
+    function copyApply() {
+      const msg = buildMsg();
       const box = document.getElementById('copyResult');
       box.style.display = 'block';
       box.innerHTML = '<div style="font-weight:700;margin-bottom:6px;">아래 문구를 길게 눌러 복사한 뒤, 문자(010-4646-8014) 또는 카톡(imonits)으로 보내주세요:</div><pre style="white-space:pre-wrap;font-family:inherit;background:#fff;padding:10px;border-radius:8px;border:1px solid #cce3d8;user-select:all;-webkit-user-select:all;">' + msg + '</pre>';
