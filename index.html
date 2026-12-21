@@ -7,7 +7,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>꿈잇다 GA · 헬스케어 라이프 사업자 모집</title>
+  <title>꿈잇다 GA · 헬스케어 라이프 GA 설계사 모집 (아이엠온잇)</title>
+  <meta name="description" content="아이엠온잇(꿈잇다 GA)이 대전에서 헬스케어 라이프 GA 설계사(위촉직)를 모집합니다. 회사·직무·근무 형태·근무 조건·지원 방법을 확인하고 온라인 지원서를 제출하세요." />
+  <meta name="theme-color" content="#0f6b50" />
+  <link rel="canonical" href="https://jskjsk1018-wq.github.io/imonit/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="꿈잇다 GA · 헬스케어 라이프 GA 설계사 모집" />
+  <meta property="og:description" content="아이엠온잇(꿈잇다 GA) 헬스케어 라이프 GA 설계사(위촉직) 모집. 온라인 지원서 접수." />
+  <meta property="og:url" content="https://jskjsk1018-wq.github.io/imonit/" />
+  <meta name="twitter:card" content="summary_large_image" />
   <style>
     :root {
       --bg: #f4f8f6;
@@ -22,6 +30,8 @@
       --border: #d9e8e1;
       --shadow: 0 8px 24px rgba(15, 107, 80, 0.08);
       --radius: 18px;
+      --yellow: #fee500;
+      --yellow-ink: #191919;
     }
 
     * {
@@ -31,12 +41,15 @@
       -webkit-tap-highlight-color: transparent;
     }
 
+    html { scroll-behavior: smooth; }
+
     body {
-      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.55;
       padding-bottom: calc(96px + env(safe-area-inset-bottom));
+      word-break: keep-all;
     }
 
     .container {
@@ -50,7 +63,7 @@
       background: linear-gradient(145deg, var(--primary-dark) 0%, var(--primary) 55%, var(--accent) 100%);
       color: #fff;
       border-radius: 24px;
-      padding: 28px 22px 24px;
+      padding: 26px 20px 22px;
       box-shadow: 0 14px 32px rgba(9, 73, 54, 0.22);
       position: relative;
       overflow: hidden;
@@ -69,10 +82,10 @@
     }
 
     .hero h1 {
-      font-size: 26px;
-      line-height: 1.3;
+      font-size: 27px;
+      line-height: 1.28;
       font-weight: 800;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.025em;
       margin-bottom: 10px;
     }
 
@@ -82,7 +95,7 @@
 
     .hero p {
       font-size: 14.5px;
-      color: rgba(255, 255, 255, 0.9);
+      color: rgba(255, 255, 255, 0.92);
       margin-bottom: 18px;
     }
 
@@ -105,29 +118,41 @@
       border: none;
       cursor: pointer;
       transition: transform 0.12s ease, opacity 0.15s ease;
+      font-family: inherit;
+      line-height: 1.3;
     }
 
-    .btn:active {
-      transform: scale(0.98);
-    }
+    .btn:active { transform: scale(0.98); }
 
-    .btn-white {
-      background: #fff;
-      color: var(--primary-dark);
-      flex: 1 1 180px;
-    }
-
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-yellow { background: var(--yellow); color: var(--yellow-ink); }
+    .btn-kakao { background: var(--yellow); color: var(--yellow-ink); }
+    .btn-white { background: #fff; color: var(--primary-dark); flex: 1 1 170px; }
     .btn-ghost {
       background: rgba(255, 255, 255, 0.15);
       color: #fff;
       border: 1px solid rgba(255, 255, 255, 0.35);
-      flex: 1 1 140px;
+      flex: 1 1 120px;
+    }
+    .btn-outline {
+      background: var(--surface-soft);
+      color: var(--primary-dark);
+      border: 1px solid var(--border);
+    }
+    .btn-block { width: 100%; }
+
+    .hero-trust {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.88);
+      font-weight: 600;
     }
 
     /* Section */
-    .section {
-      margin-top: 22px;
-    }
+    .section { margin-top: 22px; }
 
     .section-head {
       margin-bottom: 12px;
@@ -155,46 +180,343 @@
       margin-top: 4px;
     }
 
-    /* 6 Benefits Grid */
-    .grid-6 {
+    /* Target cards */
+    .targets {
+      display: grid;
+      gap: 10px;
+    }
+
+    .target {
+      display: block;
+      width: 100%;
+      text-align: left;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px 16px 14px;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      font-family: inherit;
+      color: var(--text);
+      transition: border-color 0.15s ease, transform 0.12s ease, background 0.15s ease;
+    }
+
+    .target:active { transform: scale(0.99); }
+    .target.on { border-color: var(--primary); background: #f3fbf7; }
+
+    .target-tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--primary);
+      background: var(--surface-soft);
+      border-radius: 999px;
+      padding: 3px 9px;
+      margin-bottom: 8px;
+    }
+
+    .target strong {
+      display: block;
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .target span {
+      display: block;
+      margin-top: 3px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .target em {
+      display: block;
+      margin-top: 8px;
+      font-style: normal;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    /* 6 key conditions — hero highlight grid */
+    .cond-section {
+      margin-top: 16px;
+    }
+
+    .cond-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 0 4px;
+      margin-bottom: 10px;
+    }
+
+    .cond-head h2 {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.25;
+    }
+
+    .cond-head h2 span { color: var(--primary); }
+
+    .cond-count {
+      flex: 0 0 auto;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+    }
+
+    .cond-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .cond-card {
+      position: relative;
+      background: linear-gradient(180deg, #ffffff 0%, #f1faf5 100%);
+      border: 1.5px solid #bfe4d2;
+      border-radius: 16px;
+      padding: 12px 12px 11px;
+      box-shadow: 0 6px 18px rgba(15, 107, 80, 0.10);
+      overflow: hidden;
+    }
+
+    .cond-card::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--primary) 0%, var(--accent) 100%);
+    }
+
+    .cond-top {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 5px;
+    }
+
+    .cond-icon {
+      flex: 0 0 32px;
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: #dff3e9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 17px;
+      line-height: 1;
+    }
+
+    .cond-card strong {
+      display: block;
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--primary-dark);
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+    }
+
+    .cond-card span {
+      display: block;
+      font-size: 11.5px;
+      line-height: 1.4;
+      color: var(--muted);
+      word-break: keep-all;
+    }
+
+    .cond-note {
+      margin: 8px 4px 0;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    /* Quick apply */
+    .apply-box {
+      background: var(--surface);
+      border: 1.5px solid var(--primary);
+      border-radius: 20px;
+      padding: 18px 16px 16px;
+      box-shadow: 0 12px 30px rgba(15, 107, 80, 0.12);
+      scroll-margin-top: 12px;
+    }
+
+    .apply-head { margin-bottom: 12px; }
+
+    .apply-time {
+      display: inline-block;
+      background: var(--surface-soft);
+      color: var(--primary);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .apply-head h2 {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .apply-head p {
+      margin-top: 3px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .field { margin-bottom: 13px; }
+
+    .field label {
+      display: block;
+      font-size: 13px;
+      font-weight: 800;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .field input {
+      width: 100%;
+      padding: 13px 13px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      font-size: 16px;
+      font-family: inherit;
+      background: #fbfdfc;
+      color: var(--text);
+    }
+
+    .field input:focus {
+      outline: 2px solid rgba(28, 178, 130, 0.35);
+      border-color: var(--primary);
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      flex: 1 1 calc(50% - 4px);
+      background: #fbfdfc;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 8px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      cursor: pointer;
+      transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+    }
+
+    .chip.on {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .form-error {
+      display: none;
+      margin: -4px 0 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--warn);
+    }
+
+    .sub-cta {
+      display: flex;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .sub-cta .btn { flex: 1; font-size: 13.5px; padding: 11px 8px; }
+
+    .copy-result {
+      display: none;
+      margin-top: 12px;
+      background: var(--surface-soft);
+      border-radius: 12px;
+      padding: 12px;
+      font-size: 13px;
+      color: var(--primary-dark);
+    }
+
+    .after-note {
+      margin-top: 10px;
+      background: #f3fbf7;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+      color: var(--primary-dark);
+      font-weight: 600;
+    }
+
+    /* Steps */
+    .steps {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+    }
+
+    .steps li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 13px 14px;
+      box-shadow: var(--shadow);
+    }
+
+    .steps .num {
+      flex: 0 0 28px;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      font-weight: 800;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 1px;
+    }
+
+    .steps strong { display: block; font-size: 15px; font-weight: 800; letter-spacing: -0.01em; }
+    .steps p { font-size: 13px; color: var(--muted); margin-top: 2px; }
+
+    /* Trust badges */
+    .badges {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 10px;
     }
 
-    .perk {
+    .badge {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 16px 14px;
+      padding: 14px 13px;
       box-shadow: var(--shadow);
     }
 
-    .perk-icon {
-      width: 36px;
-      height: 36px;
-      border-radius: 11px;
-      background: var(--surface-soft);
-      color: var(--primary);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 18px;
-      margin-bottom: 10px;
-    }
-
-    .perk strong {
-      display: block;
-      font-size: 15.5px;
-      font-weight: 800;
-      margin-bottom: 3px;
-    }
-
-    .perk span {
-      display: block;
-      font-size: 12.5px;
-      color: var(--muted);
-    }
+    .badge b { display: block; font-size: 14px; font-weight: 800; letter-spacing: -0.01em; }
+    .badge span { display: block; margin-top: 3px; font-size: 12px; color: var(--muted); }
 
     /* Image cards */
     .media-card {
@@ -218,9 +540,9 @@
       border-top: 1px solid var(--border);
     }
 
-    .media-caption strong {
-      color: var(--text);
-    }
+    .media-caption strong { color: var(--text); }
+
+    .stack-gap { display: grid; gap: 12px; }
 
     /* Growth Comparison */
     .growth-list {
@@ -233,10 +555,7 @@
       gap: 12px;
     }
 
-    .growth-row {
-      display: grid;
-      gap: 6px;
-    }
+    .growth-row { display: grid; gap: 6px; }
 
     .growth-top {
       display: flex;
@@ -258,10 +577,7 @@
       overflow: hidden;
     }
 
-    .bar-fill {
-      height: 100%;
-      border-radius: 999px;
-    }
+    .bar-fill { height: 100%; border-radius: 999px; }
 
     /* Partners */
     .partners {
@@ -290,10 +606,7 @@
     }
 
     /* FAQ */
-    .faq-list {
-      display: grid;
-      gap: 8px;
-    }
+    .faq-list { display: grid; gap: 8px; }
 
     .faq-item {
       background: var(--surface);
@@ -314,72 +627,35 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 10px;
       cursor: pointer;
+      font-family: inherit;
+      line-height: 1.4;
     }
 
     .faq-a {
       display: none;
-      padding: 0 16px 15px;
+      padding: 10px 16px 15px;
       font-size: 13.5px;
       color: var(--muted);
       border-top: 1px solid #f0f5f2;
-      padding-top: 10px;
     }
 
-    .faq-item.open .faq-a {
-      display: block;
+    .faq-item.open .faq-a { display: block; }
+    .faq-item.open .faq-arrow { transform: rotate(180deg); }
+
+    /* Final CTA */
+    .final-cta {
+      background: linear-gradient(145deg, var(--primary-dark) 0%, var(--primary) 70%, var(--accent) 100%);
+      color: #fff;
+      border-radius: 22px;
+      padding: 22px 18px;
+      box-shadow: 0 14px 32px rgba(9, 73, 54, 0.2);
     }
 
-    .faq-item.open .faq-arrow {
-      transform: rotate(180deg);
-    }
-
-    /* Quick Apply Form */
-    .apply-box {
-      background: var(--surface);
-      border: 1.5px solid var(--primary);
-      border-radius: 20px;
-      padding: 18px 16px;
-      box-shadow: var(--shadow);
-    }
-
-    .field {
-      margin-bottom: 12px;
-    }
-
-    .field label {
-      display: block;
-      font-size: 13px;
-      font-weight: 700;
-      margin-bottom: 5px;
-      color: var(--text);
-    }
-
-    .field input, .field select {
-      width: 100%;
-      padding: 12px 13px;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      font-size: 15px;
-      font-family: inherit;
-      background: #fbfdfc;
-      color: var(--text);
-    }
-
-    .field input:focus, .field select:focus {
-      outline: 2px solid rgba(28, 178, 130, 0.35);
-      border-color: var(--primary);
-    }
-
-    .copy-result {
-      display: none;
-      margin-top: 12px;
-      background: var(--surface-soft);
-      border-radius: 12px;
-      padding: 12px;
-      font-size: 13px;
-      color: var(--primary-dark);
-    }
+    .final-cta h2 { font-size: 21px; font-weight: 800; letter-spacing: -0.02em; }
+    .final-cta p { margin: 5px 0 14px; font-size: 13.5px; color: rgba(255,255,255,.9); }
+    .final-cta .btn { margin-top: 8px; }
 
     /* Bottom fixed bar */
     .bottom-bar {
@@ -387,7 +663,7 @@
       left: 0;
       right: 0;
       bottom: 0;
-      background: rgba(255, 255, 255, 0.94);
+      background: rgba(255, 255, 255, 0.95);
       backdrop-filter: blur(10px);
       border-top: 1px solid var(--border);
       padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
@@ -407,18 +683,9 @@
       white-space: nowrap;
     }
 
-    .btn-primary {
-      background: var(--primary);
-      color: #fff;
-      flex: 1.3;
-    }
-
-    .btn-outline {
-      background: var(--surface-soft);
-      color: var(--primary-dark);
-      border: 1px solid var(--border);
-      flex: 1;
-    }
+    .bottom-inner .btn-primary { flex: 1.25; }
+    .bottom-inner .btn-kakao { flex: 1; }
+    .bottom-inner .btn-outline { flex: 0.95; }
 
     /* Modal for zoom */
     .modal {
@@ -432,21 +699,42 @@
       padding: 16px;
     }
 
-    .modal.open {
-      display: flex;
+    .modal.open { display: flex; }
+    .modal img { max-width: 100%; max-height: 90vh; border-radius: 12px; }
+
+    .note {
+      margin-top: 10px;
+      font-size: 11.5px;
+      line-height: 1.55;
+      color: var(--muted);
+      word-break: keep-all;
     }
 
-    .modal img {
-      max-width: 100%;
-      max-height: 90vh;
-      border-radius: 12px;
+    .footer {
+      margin: 26px 4px 8px;
+      padding: 16px 4px 0;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      line-height: 1.65;
+      color: var(--muted);
+      word-break: keep-all;
     }
+
+    .footer strong { color: var(--text); font-size: 13px; }
+    .footer p + p { margin-top: 2px; }
 
     @media (min-width: 720px) {
       .hero { padding: 36px 34px; }
-      .hero h1 { font-size: 32px; }
-      .grid-6 { grid-template-columns: repeat(3, 1fr); }
+      .hero h1 { font-size: 33px; }
+      .cond-section { margin-top: 20px; }
+      .cond-head h2 { font-size: 24px; }
+      .cond-grid { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+      .cond-card { padding: 15px 15px 14px; }
+      .cond-card strong { font-size: 18px; }
+      .cond-card span { font-size: 12.5px; }
+      .targets { grid-template-columns: repeat(3, 1fr); }
       .partners { grid-template-columns: repeat(4, 1fr); }
+      .badges { grid-template-columns: repeat(4, 1fr); }
       .two-col {
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -454,113 +742,187 @@
         align-items: start;
       }
     }
+
+    /* 모집 요강 */
+    .job-list { display: grid; gap: 8px; }
+    .job-row { display: grid; grid-template-columns: 92px 1fr; gap: 10px; align-items: start; background: var(--surface); border: 1.5px solid var(--border); border-radius: 14px; padding: 12px 14px; }
+    .job-k { font-size: 12.5px; font-weight: 800; color: var(--primary); letter-spacing: -0.02em; line-height: 1.5; }
+    .job-v { font-size: 13px; font-weight: 600; color: var(--text); line-height: 1.55; word-break: keep-all; }
+    .job-v strong { font-weight: 800; }
+
+    /* 개인정보 동의 */
+    .consent-box { background: var(--surface-soft); border: 1px solid var(--border); border-radius: 14px; padding: 12px 14px; margin: 4px 0 12px; }
+    .consent-label { display: flex; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 700; color: var(--text); cursor: pointer; }
+    .consent-label input { width: 18px; height: 18px; accent-color: var(--primary); flex: 0 0 auto; margin: 0; }
+    .consent-detail { margin-top: 8px; font-size: 11.5px; line-height: 1.65; color: var(--muted); word-break: keep-all; }
+    .consent-detail p { margin: 0; }
+    .consent-detail a { color: var(--primary); text-decoration: underline; }
+
+    /* 개인정보처리방침 */
+    .privacy-box { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 16px; font-size: 12px; line-height: 1.7; color: var(--muted); word-break: keep-all; }
+    .privacy-box p + p { margin-top: 8px; }
+    .privacy-box strong { color: var(--text); }
   </style>
 </head>
 <body>
   <div class="container">
-    <!-- Hero -->
+    <!-- Hero : 3-second hook -->
     <section class="hero">
-      <div class="hero-badge">업계 최초 헬스케어 기반 라이프(상조) 기업</div>
-      <h1>꿈잇다 GA와 함께하는<br /><span>누구에게나 무한 소득의 기회</span></h1>
-      <p>환수·보증보험·시험 부담 없이, 주급 정산과 투잡으로 바로 시작할 수 있는 새로운 헬스케어 라이프 비즈니스 파트너를 모집합니다.</p>
+      <div class="hero-badge">대전 · 헬스케어 라이프 GA 설계사(위촉직) 모집</div>
+      <h1>헬스케어 라이프<br /><span>GA 설계사를 모집합니다</span></h1>
+      <p>아이엠온잇 꿈잇다 GA와 함께 대전·전국 고객의 헬스케어·상조(라이프) 상품 상담을 담당할 설계사(위촉직)를 찾습니다. 경력이 없어도 교육 후 활동을 시작할 수 있습니다.</p>
       <div class="hero-actions">
-        <a class="btn btn-white" href="https://pf.kakao.com/_cuslxj" target="_blank" rel="noopener">💬 카톡 채널 바로 문의</a>
-        <a class="btn btn-ghost" href="tel:010-4646-8014">📞 전화 (010-4646-8014)</a>
+        <a class="btn btn-yellow" href="#apply">지원서 작성하기 →</a>
+        <a class="btn btn-ghost" href="https://pf.kakao.com/_cuslxj" target="_blank" rel="noopener">💬 카톡으로 문의</a>
+      </div>
+      <div class="hero-trust">
+        <span>✔ 위촉직 모집 (정규직 채용 아님)</span>
+        <span>✔ 상담 후 결정 · 강요 없음</span>
+        <span>✔ 대전 거점</span>
       </div>
     </section>
 
-    <!-- 6 Benefits -->
+    <!-- 모집 요강 (채용 정보 5요소) -->
+    <section class="cond-section" aria-label="모집 요강">
+      <div class="cond-head">
+        <h2>모집 요강 <span>채용 정보</span></h2>
+        <span class="cond-count">5가지 확인</span>
+      </div>
+      <div class="job-list">
+        <div class="job-row"><span class="job-k">회사 / 사업자명</span><span class="job-v"><strong>아이엠온잇</strong> (브랜드명: 꿈잇다 GA)</span></div>
+        <div class="job-row"><span class="job-k">모집 직무</span><span class="job-v"><strong>헬스케어 라이프 GA 설계사</strong> — 헬스케어·상조(라이프) 상품 상담, 고객 관리, 계약 진행</span></div>
+        <div class="job-row"><span class="job-k">근무 형태</span><span class="job-v"><strong>위촉직</strong> · 대전 거점 활동 (대면 상담 중심, 활동 일정 협의)</span></div>
+        <div class="job-row"><span class="job-k">근무 조건</span><span class="job-v">채용 형태: <strong>위촉직(프리랜서)</strong> · 보수: 고정급 없이 계약·성과에 따른 수수료 정산(계약 체결 2주 후부터 매주 정산) · 활동 시간 협의</span></div>
+        <div class="job-row"><span class="job-k">지원 방법</span><span class="job-v"><strong>온라인 지원서 제출</strong> → 담당자 연락(영업일 기준 24시간 이내) → 상담(면접) → 위촉</span></div>
+      </div>
+      <p class="cond-note">※ 본 모집은 보험설계사 위촉(파트너) 모집으로, 정규직·비정규직 직원 채용과 무관합니다. 세부 조건은 상담 시 안내해 드립니다.</p>
+    </section>
+
+    <!-- Target hooks -->
     <section class="section">
       <div class="section-head">
-        <div class="section-eyebrow">WHY GGUMITDA GA</div>
-        <h2 class="section-title">부담은 없애고, 정산은 빠르게</h2>
-        <p class="section-desc">초보자도, 직장인 투잡도 리스크 없이 시작할 수 있는 6가지 조건</p>
+        <div class="section-eyebrow">START YOUR WAY</div>
+        <h2 class="section-title">지금 상황에 맞게 시작하세요</h2>
+        <p class="section-desc">내 상황을 누르면 30초 지원서에 자동으로 선택돼요.</p>
       </div>
-      <div class="grid-6">
-        <div class="perk">
-          <div class="perk-icon">💰</div>
-          <strong>환수 없음</strong>
-          <span>수수료 환수 걱정 없는 안정적인 수익 구조</span>
-        </div>
-        <div class="perk">
-          <div class="perk-icon">🛡️</div>
-          <strong>보증보험 X</strong>
-          <span>복잡한 보증보험 가입 부담 없이 시작</span>
-        </div>
-        <div class="perk">
-          <div class="perk-icon">⚡</div>
-          <strong>빠른 주급 정산</strong>
-          <span>계약 체결 2주 후부터 매주 빠른 정산</span>
-        </div>
-        <div class="perk">
-          <div class="perk-icon">🤝</div>
-          <strong>신불자 가능</strong>
-          <span>신용 조건 제한 없이 누구나 도전 가능</span>
-        </div>
-        <div class="perk">
-          <div class="perk-icon">📄</div>
-          <strong>시험 없음</strong>
-          <span>별도 자격시험 없이 교육 후 바로 활동</span>
-        </div>
-        <div class="perk">
-          <div class="perk-icon">🕒</div>
-          <strong>투잡 가능</strong>
-          <span>본업·육아와 병행 가능한 자유로운 스케줄</span>
-        </div>
+      <div class="targets">
+        <button type="button" class="target" data-t="경력단절 후 재도전" onclick="pickTarget(this)">
+          <span class="target-tag">경력단절 후 재도전</span>
+          <strong>경력 공백은 괜찮아요</strong>
+          <span>별도 자격시험 없이, 교육 후 활동을 시작합니다.</span>
+          <em>이 유형으로 지원하기 →</em>
+        </button>
+        <button type="button" class="target" data-t="새 분야 도전" onclick="pickTarget(this)">
+          <span class="target-tag">새 분야 도전</span>
+          <strong>처음 시작해도 괜찮아요</strong>
+          <span>교육 후 헬스케어·상조 상품 상담부터 배웁니다.</span>
+          <em>이 유형으로 지원하기 →</em>
+        </button>
+        <button type="button" class="target" data-t="전업 커리어 전환" onclick="pickTarget(this)">
+          <span class="target-tag">전업 커리어 전환</span>
+          <strong>정산 구조부터 확인하세요</strong>
+          <span>계약 체결 2주 후부터 매주 수수료로 정산됩니다.</span>
+          <em>이 유형으로 지원하기 →</em>
+        </button>
       </div>
     </section>
 
-    <!-- Recruit Banner & Partners -->
-    <section class="section two-col">
-      <div class="media-card">
-        <img src="recruit.jpg" alt="꿈잇다 GA 일자리 창출 모집 안내" onclick="zoomImg(this.src)" />
-        <div class="media-caption"><strong>꿈잇다 GA 사업 파트너 모집</strong> · 환수 없음 · 보증보험 X · 주급 정산 (이미지 클릭 시 확대)</div>
-      </div>
-      <div class="media-card">
-        <img src="brand.jpg" alt="꿈잇다 GA 및 제휴사 안내" onclick="zoomImg(this.src)" />
-        <div class="media-caption"><strong>든든한 제휴 네트워크</strong> · 태양라이프 · 더좋은라이프 · 트래블뱅크 · Kohlen</div>
+    <!-- 30초 3칸 간편 지원 -->
+    <section class="section" id="apply">
+      <div class="apply-box">
+        <div class="apply-head">
+          <span class="apply-time">⏱ 30초면 충분해요</span>
+          <h2>간편 상담 신청</h2>
+          <p>3가지만 남겨주시면 영업일 기준 24시간 이내에 연락드립니다.</p>
+        </div>
+
+        <div class="field">
+          <label>1. 어떤 방식으로 시작하고 싶으세요?</label>
+          <div class="chips" id="chips" role="radiogroup" aria-label="시작 유형">
+            <button type="button" class="chip" data-v="경력단절 후 재도전" onclick="setType(this)" aria-pressed="false">경력단절 후 재도전</button>
+            <button type="button" class="chip" data-v="새 분야 도전" onclick="setType(this)" aria-pressed="false">새 분야 도전</button>
+            <button type="button" class="chip" data-v="전업 커리어 전환" onclick="setType(this)" aria-pressed="false">전업 커리어 전환</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="name">2. 성함</label>
+          <input id="name" type="text" placeholder="예: 홍길동" autocomplete="name" />
+        </div>
+
+        <div class="field">
+          <label for="phone">3. 연락처</label>
+          <input id="phone" type="tel" inputmode="tel" placeholder="예: 010-1234-5678" autocomplete="tel" />
+        </div>
+
+        <div class="consent-box">
+          <label class="consent-label" for="consent">
+            <input type="checkbox" id="consent" onchange="hideError()" />
+            <span><strong>[필수]</strong> 개인정보 수집·이용에 동의합니다.</span>
+          </label>
+          <div class="consent-detail">
+            <p>· 수집·이용 목적: 상담 신청 접수 및 상담·안내 연락</p>
+            <p>· 수집 항목: 성함, 연락처, 희망 유형</p>
+            <p>· 보유·이용 기간: 상담 완료 후 6개월 이내 파기</p>
+            <p>· 동의 거부 권리: 동의를 거부하실 수 있으며, 거부 시 상담 신청이 제한됩니다.</p>
+            <p>· 자세한 내용은 <a href="#privacy">개인정보처리방침</a>을 확인해 주세요.</p>
+          </div>
+        </div>
+
+        <div class="form-error" id="formError"></div>
+
+        <button type="button" class="btn btn-primary btn-block" onclick="sendSms()">📩 30초 지원하고 상담받기</button>
+
+        <div class="sub-cta">
+          <a class="btn btn-kakao" href="https://pf.kakao.com/_cuslxj" target="_blank" rel="noopener">💬 카톡 채널 상담</a>
+          <button type="button" class="btn btn-outline" onclick="copyApply()">📝 문구만 복사</button>
+        </div>
+
+        <div class="copy-result" id="copyResult"></div>
+        <div class="after-note">지원 후에는 영업일 기준 24시간 이내에 남겨주신 번호로 연락드려요. 상담만 받고 결정하셔도 괜찮습니다.</div>
+        <p class="note">※ 입력하신 정보는 상담 접수·안내 목적으로만 사용하며, 개인정보처리방침에 따라 관리합니다. 입력 정보는 문자 앱 또는 카카오톡으로 직접 보내집니다.</p>
       </div>
     </section>
 
+    <!-- Process -->
     <section class="section">
+      <div class="section-head">
+        <div class="section-eyebrow">HOW IT WORKS</div>
+        <h2 class="section-title">지원하면 이렇게 진행돼요</h2>
+      </div>
+      <ol class="steps">
+        <li><span class="num">1</span><div><strong>30초 지원 · 카톡 상담</strong><p>시작 유형, 성함, 연락처만 남겨주세요.</p></div></li>
+        <li><span class="num">2</span><div><strong>영업일 기준 24시간 내 연락</strong><p>남겨주신 번호로 담당자가 연락드립니다.</p></div></li>
+        <li><span class="num">3</span><div><strong>수수료·정산·교육 구조 안내</strong><p>계약 조건을 먼저 투명하게 안내해 드립니다.</p></div></li>
+        <li><span class="num">4</span><div><strong>본인 선택 후 시작</strong><p>상담 후 원하실 때 결정하셔도 됩니다. 강요하지 않습니다.</p></div></li>
+      </ol>
+    </section>
+
+    <!-- Trust badges -->
+    <section class="section">
+      <div class="section-head">
+        <div class="section-eyebrow">TRUST</div>
+        <h2 class="section-title">꿈잇다 GA를 먼저 확인해 보세요</h2>
+      </div>
+      <div class="badges">
+        <div class="badge"><b>📍 대전 거점</b><span>대전 전역·전국에서도 지원할 수 있어요</span></div>
+        <div class="badge"><b>⚖️ 위촉직 모집</b><span>정규직·비정규직 직원 채용과 무관합니다</span></div>
+        <div class="badge"><b>🤝 상담 후 결정</b><span>조건을 먼저 안내하고, 강요하지 않습니다</span></div>
+        <div class="badge"><b>🛡️ 제휴 네트워크</b><span>태양라이프·더좋은라이프·트래블뱅크·Kohlen</span></div>
+      </div>
+    </section>
+
+    <!-- Partners -->
+    <section class="section">
+      <div class="section-head">
+        <div class="section-eyebrow">PARTNERS</div>
+        <h2 class="section-title">제휴 네트워크</h2>
+      </div>
       <div class="partners">
         <div class="partner-pill">태양라이프<small>라이프·상조 제휴</small></div>
         <div class="partner-pill">더좋은라이프<small>라이프·상조 제휴</small></div>
         <div class="partner-pill">트래블뱅크<small>크루즈여행 전문기업</small></div>
         <div class="partner-pill">Kohlen<small>헬스케어 파트너</small></div>
-      </div>
-    </section>
-
-    <!-- Market Outlook -->
-    <section class="section">
-      <div class="section-head">
-        <div class="section-eyebrow">2026 ~ 2036 MARKET OUTLOOK</div>
-        <h2 class="section-title">왜 지금 헬스케어·라이프(상조)인가요?</h2>
-        <p class="section-desc">고령화와 웰니스 수요 증가로 향후 10년간 가장 가파른 성장이 전망되는 분야입니다.</p>
-      </div>
-      <div class="two-col">
-        <div class="growth-list">
-          <div class="growth-row">
-            <div class="growth-top"><span>1. 헬스케어 시장</span><span class="growth-val up">10년 누적 +97%</span></div>
-            <div class="bar-bg"><div class="bar-fill" style="width:97%;background:#0f6b50;"></div></div>
-          </div>
-          <div class="growth-row">
-            <div class="growth-top"><span>2. 라이프(상조) 시장</span><span class="growth-val mid">10년 누적 +63%</span></div>
-            <div class="bar-bg"><div class="bar-fill" style="width:63%;background:#d9822b;"></div></div>
-          </div>
-          <div class="growth-row">
-            <div class="growth-top"><span>3. 네트워크 시장</span><span class="growth-val flat">10년 누적 +10%</span></div>
-            <div class="bar-bg"><div class="bar-fill" style="width:20%;background:#7c8b85;"></div></div>
-          </div>
-          <div class="growth-row">
-            <div class="growth-top"><span>4. 기존 보험 시장</span><span class="growth-val down">10년 누적 -26%</span></div>
-            <div class="bar-bg"><div class="bar-fill" style="width:26%;background:#c83e37;"></div></div>
-          </div>
-        </div>
-        <div class="media-card">
-          <img src="outlook.jpg" alt="대한민국 4대 산업 성장 전망 2026~2036" onclick="zoomImg(this.src)" />
-          <div class="media-caption"><strong>4대 산업 성장 전망 리포트</strong> · 이미지를 누르면 크게 볼 수 있어요</div>
-        </div>
       </div>
     </section>
 
@@ -573,67 +935,74 @@
       <div class="faq-list">
         <div class="faq-item">
           <button class="faq-q" onclick="toggleFaq(this)">Q. 경험이 전혀 없는데 시작할 수 있나요? <span class="faq-arrow">▾</span></button>
-          <div class="faq-a">네! 별도 자격시험이나 보증보험 없이 안내해 드리는 절차에 따라 바로 시작하실 수 있습니다.</div>
+          <div class="faq-a">네. 별도의 자격시험 없이 교육 후 활동하실 수 있으며, 보증보험 가입 부담 없이 안내해 드리는 절차에 따라 시작하실 수 있습니다.</div>
         </div>
         <div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)">Q. 정말 환수가 없고 투잡도 가능한가요? <span class="faq-arrow">▾</span></button>
-          <div class="faq-a">네, 환수 부담이 없고 본업이나 육아와 병행하는 투잡·부업 형태로도 유연하게 활동하실 수 있습니다.</div>
+          <button class="faq-q" onclick="toggleFaq(this)">Q. 수수료 환수 부담이 있나요? <span class="faq-arrow">▾</span></button>
+          <div class="faq-a">계약 조건상 수수료 환수 부담이 없습니다. 세부 조건은 상담 시 안내해 드립니다.</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" onclick="toggleFaq(this)">Q. 정산은 언제 어떻게 받나요? <span class="faq-arrow">▾</span></button>
-          <div class="faq-a">계약 체결 2주 후부터 매주 주급으로 빠르게 정산됩니다. 세부 수수료 구조는 상담 시 투명하게 안내해 드립니다.</div>
+          <div class="faq-a">계약 체결 2주 후부터 매주 수수료로 정산됩니다. 세부 수수료 구조는 상담 시 투명하게 안내해 드립니다.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Q. 정규직 직원 채용인가요? <span class="faq-arrow">▾</span></button>
+          <div class="faq-a">아닙니다. 본 모집은 보험설계사 위촉(파트너) 모집이며, 정규직·비정규직 직원 채용과 무관합니다.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Q. 대전이 아니어도 지원할 수 있나요? <span class="faq-arrow">▾</span></button>
+          <div class="faq-a">네. 대전을 거점으로 대전 전역과 전국에서 지원하실 수 있습니다. 상담 시 활동 지역에 맞춰 안내해 드립니다.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Q. 지원하면 어떤 순서로 진행되나요? <span class="faq-arrow">▾</span></button>
+          <div class="faq-a">지원 → 영업일 기준 24시간 이내 연락 → 수수료·정산·교육 구조 안내 → 본인 선택 후 진행 순서입니다. 상담만 받고 결정하지 않으셔도 괜찮습니다.</div>
         </div>
       </div>
     </section>
 
-    <!-- Apply -->
-    <section class="section" id="apply">
-      <div class="section-head">
-        <div class="section-eyebrow">CONTACT & APPLY</div>
-        <h2 class="section-title">1분 간편 상담 신청</h2>
-        <p class="section-desc"><strong>카카오톡 채널</strong>, 전화 <strong>010-4646-8014</strong>, 또는 카카오톡 ID <strong>imonits</strong>로 바로 문의하세요.</p>
-      </div>
-      <div class="apply-box">
-        <a class="btn" style="width:100%;background:#fee500;color:#191919;margin-bottom:12px;" href="https://pf.kakao.com/_cuslxj" target="_blank" rel="noopener">💬 카카오톡 채널로 바로 상담하기</a>
-        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fef9c3;border:1px solid #fde047;border-radius:12px;padding:11px 13px;margin-bottom:14px;">
-          <div>
-            <div style="font-size:12px;color:#713f12;font-weight:700;">카카오톡 ID 상담 (길게 눌러 복사)</div>
-            <div style="font-size:16px;font-weight:800;color:#422006;user-select:all;-webkit-user-select:all;">imonits</div>
-          </div>
-          <span style="background:#fee500;color:#191919;padding:8px 12px;border-radius:10px;font-size:12.5px;font-weight:700;">ID 검색 허용</span>
-        </div>
-        <div class="field">
-          <label for="name">성함</label>
-          <input id="name" type="text" placeholder="예: 홍길동" />
-        </div>
-        <div class="field">
-          <label for="phone">연락처</label>
-          <input id="phone" type="tel" placeholder="예: 010-1234-5678" />
-        </div>
-        <div class="field">
-          <label for="region">거주 지역 / 희망 형태</label>
-          <select id="type">
-            <option value="투잡/부업 희망">투잡/부업 희망</option>
-            <option value="전업/본업 희망">전업/본업 희망</option>
-            <option value="사업 설명·수수료 상담">사업 설명·수수료 상담</option>
-          </select>
-        </div>
-        <button class="btn btn-primary" style="width:100%;" onclick="sendSms()">📩 입력 내용으로 바로 문자 보내기</button>
-        <div style="display:flex;gap:8px;margin-top:8px;">
-          <button type="button" class="btn btn-outline" style="flex:1;font-size:13.5px;padding:11px 10px;" onclick="copyApply()">📝 문구만 만들기</button>
-          <a class="btn" style="flex:1;background:#fee500;color:#191919;font-size:13.5px;padding:11px 10px;" href="https://pf.kakao.com/_cuslxj" target="_blank" rel="noopener">💬 카톡 채널 문의</a>
-        </div>
-        <div class="copy-result" id="copyResult" style="user-select:text;-webkit-user-select:text;"></div>
+    <!-- Final CTA -->
+    <section class="section">
+      <div class="final-cta">
+        <h2>고민만 하지 말고, 30초면 확인할 수 있어요</h2>
+        <p>지원 후 영업일 기준 24시간 이내에 연락드립니다. 대전 거점.</p>
+        <a class="btn btn-yellow btn-block" href="#apply">지원서 작성하기 →</a>
+        <a class="btn btn-ghost btn-block" href="https://pf.kakao.com/_cuslxj" target="_blank" rel="noopener">💬 카톡 채널로 상담하기</a>
       </div>
     </section>
+
+    <!-- 개인정보처리방침 -->
+    <section class="section" id="privacy">
+      <div class="section-head">
+        <div class="section-eyebrow">PRIVACY</div>
+        <h2 class="section-title">개인정보처리방침</h2>
+      </div>
+      <div class="privacy-box">
+        <p><strong>1. 개인정보 수집·이용 목적</strong><br />상담 신청 접수, 본인 확인, 상담 및 안내 연락</p>
+        <p><strong>2. 수집하는 개인정보 항목</strong><br />성함, 연락처, 희망 유형</p>
+        <p><strong>3. 개인정보의 보유·이용 기간</strong><br />상담 완료 후 6개월 이내 지체 없이 파기</p>
+        <p><strong>4. 동의 거부 권리</strong><br />정보주체는 개인정보 수집·이용에 대한 동의를 거부할 권리가 있으며, 거부 시 상담 신청이 제한될 수 있습니다.</p>
+        <p><strong>5. 개인정보의 제3자 제공</strong><br />원칙적으로 제3자에게 제공하지 않으며, 법령에 근거한 경우에만 제공합니다.</p>
+        <p><strong>6. 개인정보 관리 책임자</strong><br />아이엠온잇 (대표 김설희) · 연락처 010-4646-8014</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p><strong>꿈잇다 GA</strong> · 헬스케어 라이프 General Agency</p>
+      <p>상호: 아이엠온잇 · 대표: 김설희 · 사업자등록번호: 302-25-67953</p>
+      <p>사업장 소재지: 대전광역시 동구 신기로 51, 106동 1층 103호(가오동)</p>
+      <p>연락처: 010-4646-8014 · 카카오톡 채널: pf.kakao.com/_cuslxj</p>
+      <p>브랜드명 꿈잇다 GA는 아이엠온잇이 운영하는 브랜드입니다.</p>
+      <p>※ 본 모집은 보험설계사 위촉(파트너) 모집으로, 정규직·비정규직 직원 채용과 무관합니다.</p>
+      <p><a href="#privacy" style="color:var(--primary);font-weight:700;">개인정보처리방침</a></p>
+    </footer>
   </div>
 
   <!-- Fixed Bottom Bar -->
   <div class="bottom-bar">
     <div class="bottom-inner">
-      <a class="btn" style="background:#fee500;color:#191919;flex:1.2;" href="https://pf.kakao.com/_cuslxj" target="_blank" rel="noopener">💬 카톡 채널</a>
-      <a class="btn btn-primary" href="tel:010-4646-8014" style="flex:1;">📞 전화 상담</a>
-      <a class="btn btn-outline" href="#apply" style="flex:0.9;">📝 지원</a>
+      <a class="btn btn-primary" href="#apply">📝 30초 지원</a>
+      <a class="btn btn-kakao" href="https://pf.kakao.com/_cuslxj" target="_blank" rel="noopener">💬 카톡 상담</a>
+      <a class="btn btn-outline" href="tel:010-4646-8014">📞 전화</a>
     </div>
   </div>
 
@@ -643,36 +1012,116 @@
   </div>
 
   <script>
+    var selectedType = '';
+
+    function setType(el) {
+      selectedType = el.getAttribute('data-v');
+      var chips = document.querySelectorAll('.chip');
+      for (var i = 0; i < chips.length; i++) {
+        chips[i].classList.remove('on');
+        chips[i].setAttribute('aria-pressed', 'false');
+      }
+      el.classList.add('on');
+      el.setAttribute('aria-pressed', 'true');
+      var targets = document.querySelectorAll('.target');
+      for (var j = 0; j < targets.length; j++) {
+        targets[j].classList.toggle('on', targets[j].getAttribute('data-t') === selectedType);
+      }
+      hideError();
+    }
+
+    function pickTarget(el) {
+      var t = el.getAttribute('data-t');
+      var chips = document.querySelectorAll('.chip');
+      for (var i = 0; i < chips.length; i++) {
+        if (chips[i].getAttribute('data-v') === t) {
+          setType(chips[i]);
+          break;
+        }
+      }
+      var box = document.getElementById('apply');
+      if (box) box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      var nameInput = document.getElementById('name');
+      if (nameInput) setTimeout(function () { nameInput.focus({ preventScroll: true }); }, 450);
+    }
+
     function toggleFaq(btn) {
       btn.parentElement.classList.toggle('open');
     }
+
     function zoomImg(src) {
       document.getElementById('modalImg').src = src;
       document.getElementById('modal').classList.add('open');
     }
-    function buildMsg() {
-      const name = document.getElementById('name').value.trim() || '(성함)';
-      const phone = document.getElementById('phone').value.trim() || '(연락처)';
-      const type = document.getElementById('type').value;
-      return `[꿈잇다 GA 사업자 모집 상담 신청]\n성함: ${name}\n연락처: ${phone}\n희망: ${type}`;
+
+    function showError(msg) {
+      var el = document.getElementById('formError');
+      el.textContent = msg;
+      el.style.display = 'block';
     }
+
+    function hideError() {
+      var el = document.getElementById('formError');
+      if (el) el.style.display = 'none';
+    }
+
+    function buildMsg() {
+      var name = document.getElementById('name').value.trim() || '(성함)';
+      var phone = document.getElementById('phone').value.trim() || '(연락처)';
+      var type = selectedType || '(시작 유형 미선택)';
+      return '[꿈잇다 GA 설계사 지원]\n시작 유형: ' + type + '\n성함: ' + name + '\n연락처: ' + phone;
+    }
+
+    function validate() {
+      if (!selectedType) { showError('1번 시작 유형을 하나 선택해 주세요.'); return false; }
+      var name = document.getElementById('name').value.trim();
+      if (name.length < 1) { showError('2번 성함을 입력해 주세요.'); document.getElementById('name').focus(); return false; }
+      var phone = document.getElementById('phone').value.replace(/[^0-9]/g, '');
+      if (phone.length < 9 || phone.length > 11) { showError('3번 연락처를 정확히 입력해 주세요. (예: 010-1234-5678)'); document.getElementById('phone').focus(); return false; }
+      var consent = document.getElementById('consent');
+      if (consent && !consent.checked) { showError('개인정보 수집·이용에 동의해 주세요. (필수)'); consent.focus(); return false; }
+      hideError();
+      return true;
+    }
+
     function sendSms() {
-      const msg = buildMsg();
-      const box = document.getElementById('copyResult');
+      if (!validate()) return;
+      var msg = buildMsg();
+      var box = document.getElementById('copyResult');
       box.style.display = 'block';
-      box.innerHTML = '<div style="font-weight:700;margin-bottom:6px;">문자 앱이 안 열리면 아래 버튼을 누르거나 문구를 복사해 010-4646-8014로 보내주세요:</div><a class="btn btn-primary" style="width:100%;margin-bottom:8px;font-size:14px;padding:11px;" href="sms:01046468014?body=' + encodeURIComponent(msg) + '">📩 문자 앱 열기 (010-4646-8014)</a><pre style="white-space:pre-wrap;font-family:inherit;background:#fff;padding:10px;border-radius:8px;border:1px solid #cce3d8;user-select:all;-webkit-user-select:all;">' + msg + '</pre>';
-      const a = document.createElement('a');
+      box.innerHTML = '<div style="font-weight:700;margin-bottom:6px;">문자 앱이 안 열리면 아래 버튼을 누르거나, 문구를 복사해 010-4646-8014로 보내주세요:</div><a class="btn btn-primary" style="width:100%;margin-bottom:8px;font-size:14px;padding:11px;" href="sms:01046468014?body=' + encodeURIComponent(msg) + '">📩 문자 앱 열기 (010-4646-8014)</a><pre style="white-space:pre-wrap;font-family:inherit;background:#fff;padding:10px;border-radius:8px;border:1px solid #cce3d8;user-select:all;-webkit-user-select:all;">' + msg + '</pre>';
+      var a = document.createElement('a');
       a.href = 'sms:01046468014?body=' + encodeURIComponent(msg);
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
     }
+
     function copyApply() {
-      const msg = buildMsg();
-      const box = document.getElementById('copyResult');
+      var msg = buildMsg();
+      var box = document.getElementById('copyResult');
       box.style.display = 'block';
       box.innerHTML = '<div style="font-weight:700;margin-bottom:6px;">아래 문구를 길게 눌러 복사한 뒤, 문자(010-4646-8014) 또는 카톡(imonits)으로 보내주세요:</div><pre style="white-space:pre-wrap;font-family:inherit;background:#fff;padding:10px;border-radius:8px;border:1px solid #cce3d8;user-select:all;-webkit-user-select:all;">' + msg + '</pre>';
     }
+
+    /* 광고 소재별 랜딩 파라미터: ?t=1|2|3 (또는 career|balance|full) → 시작 유형 자동 선택 */
+    (function () {
+      try {
+        var p = new URLSearchParams(location.search).get('t');
+        if (!p) return;
+        var map = { '1': '경력단절 후 재도전', '2': '새 분야 도전', '3': '전업 커리어 전환', 'career': '경력단절 후 재도전', 'balance': '새 분야 도전', 'full': '전업 커리어 전환' };
+        var v = map[p];
+        if (!v) return;
+        var chips = document.querySelectorAll('.chip');
+        for (var i = 0; i < chips.length; i++) {
+          if (chips[i].getAttribute('data-v') === v) { setType(chips[i]); break; }
+        }
+        var targets = document.querySelectorAll('.target');
+        for (var j = 0; j < targets.length; j++) {
+          targets[j].classList.toggle('on', targets[j].getAttribute('data-t') === v);
+        }
+      } catch (e) {}
+    })();
   </script>
 </body>
 </html>
