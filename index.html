@@ -8,787 +8,469 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>꿈잇다 GA · 헬스케어 라이프 GA 설계사 모집 (아이엠온잇)</title>
-  <meta name="description" content="아이엠온잇(꿈잇다 GA)이 대전에서 헬스케어 라이프 GA 설계사(위촉직)를 모집합니다. 회사·직무·근무 형태·근무 조건·지원 방법을 확인하고 온라인 지원서를 제출하세요." />
-  <meta name="theme-color" content="#0f6b50" />
+  <meta name="description" content="아이엠온잇(꿈잇다 GA)이 대전에서 헬스케어 라이프 GA 설계사(위촉직)를 모집합니다. 신용 제한 없이, 환수 걱정 없는 정산, 본업 병행 가능, 1:1 교육·자료 지원. 회사·직무·근무 형태·근무 조건·지원 방법을 확인하고 온라인 지원서를 제출하세요." />
+  <meta name="theme-color" content="#faf6ef" />
   <link rel="canonical" href="https://jskjsk1018-wq.github.io/imonit/" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="꿈잇다 GA · 헬스케어 라이프 GA 설계사 모집" />
-  <meta property="og:description" content="아이엠온잇(꿈잇다 GA) 헬스케어 라이프 GA 설계사(위촉직) 모집. 온라인 지원서 접수." />
+  <meta property="og:description" content="아이엠온잇(꿈잇다 GA) 헬스케어 라이프 GA 설계사(위촉직) 모집. 신용 제한 없이, 환수 걱정 없는 정산, 1:1 교육·자료 지원." />
   <meta property="og:url" content="https://jskjsk1018-wq.github.io/imonit/" />
+  <meta property="og:image" content="https://jskjsk1018-wq.github.io/imonit/images/photo_consult.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <style>
     :root {
-      --bg: #f4f8f6;
+      --bg: #faf6ef;
+      --bg-soft: #f3ece1;
       --surface: #ffffff;
-      --surface-soft: #eaf5f0;
-      --text: #13221c;
-      --muted: #52675e;
-      --primary: #0f6b50;
-      --primary-dark: #094936;
-      --accent: #1cb282;
-      --warn: #c83e37;
-      --border: #d9e8e1;
-      --shadow: 0 8px 24px rgba(15, 107, 80, 0.08);
-      --radius: 18px;
-      --yellow: #fee500;
-      --yellow-ink: #191919;
+      --ink: #1f2c33;
+      --muted: #5c6a72;
+      --navy: #22394a;
+      --navy-deep: #1a2e3d;
+      --sage: #6f8f7b;
+      --sage-deep: #4b6b58;
+      --sage-soft: #e9f0ea;
+      --gold: #a96f33;
+      --gold-soft: #f5e7d6;
+      --line: #e8e0d2;
+      --line-soft: #f0e9dd;
+      --kakao: #fee500;
+      --kakao-ink: #1c1c1c;
+      --warn: #c0453c;
+      --shadow: 0 10px 30px rgba(34, 57, 74, 0.07);
+      --shadow-soft: 0 4px 16px rgba(34, 57, 74, 0.05);
+      --radius: 22px;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      -webkit-tap-highlight-color: transparent;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
     html { scroll-behavior: smooth; }
 
     body {
       font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
       background: var(--bg);
-      color: var(--text);
-      line-height: 1.55;
-      padding-bottom: calc(96px + env(safe-area-inset-bottom));
-      word-break: keep-all;
-    }
-
-    .container {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 16px;
-    }
-
-    /* Hero */
-    .hero {
-      background: linear-gradient(145deg, var(--primary-dark) 0%, var(--primary) 55%, var(--accent) 100%);
-      color: #fff;
-      border-radius: 24px;
-      padding: 26px 20px 22px;
-      box-shadow: 0 14px 32px rgba(9, 73, 54, 0.22);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero-badge {
-      display: inline-block;
-      background: rgba(255, 255, 255, 0.16);
-      border: 1px solid rgba(255, 255, 255, 0.28);
-      padding: 5px 12px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.6;
       letter-spacing: -0.01em;
-      margin-bottom: 12px;
+      padding-bottom: calc(92px + env(safe-area-inset-bottom));
+      word-break: keep-all;
+      -webkit-font-smoothing: antialiased;
     }
 
+    img { display: block; max-width: 100%; }
+
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 18px; }
+
+    /* ── Header ───────────────────────────── */
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; padding: 18px 0 6px;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--navy); }
+    .brand svg { display: block; }
+    .brand b { font-size: 19px; font-weight: 800; letter-spacing: -0.02em; }
+    .brand small { font-size: 12px; font-weight: 600; color: var(--muted); margin-left: 2px; }
+    .top-cta {
+      display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px;
+      border-radius: 999px; background: var(--navy); color: #fff;
+      font-size: 13.5px; font-weight: 700; text-decoration: none;
+    }
+
+    /* ── Hero ─────────────────────────────── */
+    .hero { display: grid; gap: 26px; padding: 20px 0 6px; align-items: center; }
+    .hero-kicker {
+      display: inline-block; padding: 6px 13px; border-radius: 999px;
+      background: var(--bg-soft); color: var(--sage-deep);
+      font-size: 12.5px; font-weight: 700; letter-spacing: -0.01em;
+    }
     .hero h1 {
-      font-size: 27px;
-      line-height: 1.28;
-      font-weight: 800;
-      letter-spacing: -0.025em;
-      margin-bottom: 10px;
+      margin-top: 14px;
+      font-size: clamp(30px, 5.2vw, 46px);
+      line-height: 1.24; font-weight: 800; letter-spacing: -0.035em;
+      color: var(--navy);
     }
-
-    .hero h1 span {
-      color: #b8ffdf;
+    .hero h1 .hl {
+      background: linear-gradient(transparent 64%, #f2e2c9 64%);
+      padding: 0 2px;
     }
-
-    .hero p {
-      font-size: 14.5px;
-      color: rgba(255, 255, 255, 0.92);
-      margin-bottom: 18px;
+    .hero-desc { margin-top: 14px; font-size: 15.5px; line-height: 1.7; color: var(--muted); max-width: 33em; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .hero-facts {
+      list-style: none; display: flex; flex-wrap: wrap; gap: 8px 16px;
+      margin-top: 18px; font-size: 13px; font-weight: 600; color: var(--sage-deep);
     }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
+    .hero-facts li { display: flex; align-items: center; gap: 6px; }
+    .hero-facts li::before {
+      content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--sage);
     }
+    .hero-sms { margin-top: 12px; font-size: 13px; }
+    .hero-sms a { color: var(--sage-deep); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 
+    .hero-photo {
+      border-radius: 26px; overflow: hidden;
+      box-shadow: 0 22px 48px rgba(34, 57, 74, 0.14);
+      background: var(--bg-soft);
+    }
+    .hero-photo img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+
+    /* ── Buttons ──────────────────────────── */
     .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 13px 18px;
-      border-radius: 14px;
-      font-size: 15px;
-      font-weight: 700;
-      text-decoration: none;
-      border: none;
-      cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      min-height: 50px; padding: 13px 20px; border-radius: 15px;
+      font-family: inherit; font-size: 15px; font-weight: 700; line-height: 1.3;
+      text-decoration: none; border: none; cursor: pointer;
       transition: transform 0.12s ease, opacity 0.15s ease;
-      font-family: inherit;
-      line-height: 1.3;
     }
-
     .btn:active { transform: scale(0.98); }
-
-    .btn-primary { background: var(--primary); color: #fff; }
-    .btn-yellow { background: var(--yellow); color: var(--yellow-ink); }
-    .btn-kakao { background: var(--yellow); color: var(--yellow-ink); }
-    .btn-white { background: #fff; color: var(--primary-dark); flex: 1 1 170px; }
-    .btn-ghost {
-      background: rgba(255, 255, 255, 0.15);
-      color: #fff;
-      border: 1px solid rgba(255, 255, 255, 0.35);
-      flex: 1 1 120px;
-    }
-    .btn-outline {
-      background: var(--surface-soft);
-      color: var(--primary-dark);
-      border: 1px solid var(--border);
-    }
+    .btn-primary { background: var(--navy); color: #fff; }
+    .btn-sage { background: var(--sage-deep); color: #fff; }
+    .btn-kakao { background: var(--kakao); color: var(--kakao-ink); }
+    .btn-outline { background: var(--surface); color: var(--navy); border: 1px solid var(--line); }
+    .btn-gold { background: #f1d9ae; color: var(--navy-deep); }
+    .btn-ghost { background: rgba(255, 255, 255, 0.12); color: #fff; border: 1px solid rgba(255, 255, 255, 0.34); }
     .btn-block { width: 100%; }
 
-    .hero-trust {
-      margin-top: 14px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px 12px;
-      font-size: 12px;
-      color: rgba(255, 255, 255, 0.88);
-      font-weight: 600;
+    /* ── Sections ─────────────────────────── */
+    .section { margin-top: 52px; }
+    .sec-head { margin-bottom: 18px; }
+    .sec-head h2 {
+      font-size: clamp(22px, 3.4vw, 30px);
+      font-weight: 800; letter-spacing: -0.03em; line-height: 1.32; color: var(--navy);
     }
+    .sec-head p { margin-top: 8px; font-size: 14.5px; color: var(--muted); }
 
-    /* Section */
-    .section { margin-top: 22px; }
-
-    .section-head {
-      margin-bottom: 12px;
-      padding: 0 4px;
+    /* ── 6 Benefits ───────────────────────── */
+    .benefit-grid { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .benefit-card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 18px;
+      padding: 17px 15px 16px; box-shadow: var(--shadow-soft);
     }
-
-    .section-eyebrow {
-      font-size: 12px;
-      font-weight: 800;
-      color: var(--primary);
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
+    .benefit-card .b-title {
+      display: flex; align-items: center; flex-wrap: wrap; gap: 6px;
+      font-size: 16.5px; font-weight: 800; letter-spacing: -0.025em; color: var(--navy); line-height: 1.3;
     }
-
-    .section-title {
-      font-size: 20px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      margin-top: 2px;
+    .benefit-card .b-x {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 22px; height: 22px; border-radius: 8px;
+      background: var(--gold-soft); color: var(--gold);
+      font-size: 14px; font-weight: 900; line-height: 1;
     }
+    .benefit-card .b-desc { display: block; margin-top: 7px; font-size: 12.5px; line-height: 1.55; color: var(--muted); }
+    .benefit-note { margin-top: 10px; font-size: 11.5px; color: var(--muted); }
 
-    .section-desc {
-      font-size: 13.5px;
-      color: var(--muted);
-      margin-top: 4px;
+    /* ── Split (photo + copy) ─────────────── */
+    .split { display: grid; gap: 20px; align-items: center; }
+    .split figure { border-radius: 24px; overflow: hidden; box-shadow: var(--shadow); background: var(--bg-soft); }
+    .split figure img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+    .split h2 { font-size: clamp(22px, 3.2vw, 29px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.32; color: var(--navy); }
+    .split p { margin-top: 10px; font-size: 14.5px; color: var(--muted); line-height: 1.7; }
+    .dot-list { list-style: none; display: grid; gap: 9px; margin-top: 16px; }
+    .dot-list li {
+      display: flex; gap: 10px; align-items: flex-start;
+      background: var(--surface); border: 1px solid var(--line-soft);
+      border-radius: 14px; padding: 12px 14px; font-size: 13.5px; color: var(--ink); line-height: 1.55;
     }
-
-    /* Target cards */
-    .targets {
-      display: grid;
-      gap: 10px;
+    .dot-list li::before {
+      content: ""; flex: 0 0 6px; width: 6px; height: 6px; border-radius: 50%;
+      background: var(--sage); margin-top: 7px;
     }
+    .dot-list b { color: var(--navy); font-weight: 800; }
 
+    /* ── 모집 요강 ────────────────────────── */
+    .job-card {
+      background: var(--surface); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 4px 18px; box-shadow: var(--shadow);
+    }
+    .job-row {
+      display: grid; grid-template-columns: 86px 1fr; gap: 12px; align-items: start;
+      padding: 15px 0; border-top: 1px solid var(--line-soft);
+    }
+    .job-row:first-child { border-top: none; }
+    .job-k { font-size: 12.5px; font-weight: 800; color: var(--sage-deep); line-height: 1.55; letter-spacing: -0.02em; }
+    .job-v { font-size: 13.5px; font-weight: 600; color: var(--ink); line-height: 1.6; }
+    .job-v strong { font-weight: 800; color: var(--navy); }
+    .cond-note { margin: 10px 2px 0; font-size: 11.5px; color: var(--muted); line-height: 1.6; }
+
+    /* ── Targets ──────────────────────────── */
+    .targets { display: grid; gap: 10px; }
     .target {
-      display: block;
-      width: 100%;
-      text-align: left;
-      background: var(--surface);
-      border: 1.5px solid var(--border);
-      border-radius: var(--radius);
-      padding: 15px 16px 14px;
-      box-shadow: var(--shadow);
-      cursor: pointer;
-      font-family: inherit;
-      color: var(--text);
+      display: block; width: 100%; text-align: left;
+      background: var(--surface); border: 1.5px solid var(--line); border-radius: 18px;
+      padding: 17px 16px 15px; box-shadow: var(--shadow-soft); cursor: pointer;
+      font-family: inherit; color: var(--ink);
       transition: border-color 0.15s ease, transform 0.12s ease, background 0.15s ease;
     }
-
     .target:active { transform: scale(0.99); }
-    .target.on { border-color: var(--primary); background: #f3fbf7; }
-
+    .target.on { border-color: var(--sage); background: #f4f8f3; }
     .target-tag {
-      display: inline-block;
-      font-size: 11.5px;
-      font-weight: 800;
-      color: var(--primary);
-      background: var(--surface-soft);
-      border-radius: 999px;
-      padding: 3px 9px;
-      margin-bottom: 8px;
+      display: inline-block; font-size: 11.5px; font-weight: 800; color: var(--sage-deep);
+      background: var(--sage-soft); border-radius: 999px; padding: 3px 10px; margin-bottom: 8px;
     }
+    .target strong { display: block; font-size: 17px; font-weight: 800; letter-spacing: -0.02em; color: var(--navy); }
+    .target span { display: block; margin-top: 4px; font-size: 13px; color: var(--muted); }
+    .target em { display: block; margin-top: 10px; font-style: normal; font-size: 13px; font-weight: 800; color: var(--sage-deep); }
 
-    .target strong {
-      display: block;
-      font-size: 17px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-    }
-
-    .target span {
-      display: block;
-      margin-top: 3px;
-      font-size: 13px;
-      color: var(--muted);
-    }
-
-    .target em {
-      display: block;
-      margin-top: 8px;
-      font-style: normal;
-      font-size: 13px;
-      font-weight: 800;
-      color: var(--primary);
-    }
-
-    /* 6 key conditions — hero highlight grid */
-    .cond-section {
-      margin-top: 16px;
-    }
-
-    .cond-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 0 4px;
-      margin-bottom: 10px;
-    }
-
-    .cond-head h2 {
-      font-size: 20px;
-      font-weight: 800;
-      letter-spacing: -0.025em;
-      line-height: 1.25;
-    }
-
-    .cond-head h2 span { color: var(--primary); }
-
-    .cond-count {
-      flex: 0 0 auto;
-      background: var(--primary);
-      color: #fff;
-      border-radius: 999px;
-      padding: 4px 10px;
-      font-size: 11.5px;
-      font-weight: 800;
-      letter-spacing: 0.02em;
-    }
-
-    .cond-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 8px;
-    }
-
-    .cond-card {
-      position: relative;
-      background: linear-gradient(180deg, #ffffff 0%, #f1faf5 100%);
-      border: 1.5px solid #bfe4d2;
-      border-radius: 16px;
-      padding: 12px 12px 11px;
-      box-shadow: 0 6px 18px rgba(15, 107, 80, 0.10);
-      overflow: hidden;
-    }
-
-    .cond-card::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      right: 0;
-      top: 0;
-      height: 4px;
-      background: linear-gradient(90deg, var(--primary) 0%, var(--accent) 100%);
-    }
-
-    .cond-top {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 5px;
-    }
-
-    .cond-icon {
-      flex: 0 0 32px;
-      width: 32px;
-      height: 32px;
-      border-radius: 10px;
-      background: #dff3e9;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 17px;
-      line-height: 1;
-    }
-
-    .cond-card strong {
-      display: block;
-      font-size: 16.5px;
-      font-weight: 800;
-      color: var(--primary-dark);
-      letter-spacing: -0.025em;
-      line-height: 1.2;
-    }
-
-    .cond-card span {
-      display: block;
-      font-size: 11.5px;
-      line-height: 1.4;
-      color: var(--muted);
-      word-break: keep-all;
-    }
-
-    .cond-note {
-      margin: 8px 4px 0;
-      font-size: 11px;
-      color: var(--muted);
-    }
-
-    /* Quick apply */
+    /* ── Apply form ───────────────────────── */
     .apply-box {
-      background: var(--surface);
-      border: 1.5px solid var(--primary);
-      border-radius: 20px;
-      padding: 18px 16px 16px;
-      box-shadow: 0 12px 30px rgba(15, 107, 80, 0.12);
-      scroll-margin-top: 12px;
+      background: var(--surface); border: 1.5px solid var(--sage);
+      border-radius: 26px; padding: 22px 18px 20px; box-shadow: 0 16px 40px rgba(34, 57, 74, 0.1);
+      scroll-margin-top: 16px;
     }
-
-    .apply-head { margin-bottom: 12px; }
-
+    .apply-head { margin-bottom: 16px; }
     .apply-time {
-      display: inline-block;
-      background: var(--surface-soft);
-      color: var(--primary);
-      border-radius: 999px;
-      padding: 3px 10px;
-      font-size: 12px;
-      font-weight: 800;
-      margin-bottom: 6px;
+      display: inline-block; background: var(--sage-soft); color: var(--sage-deep);
+      border-radius: 999px; padding: 4px 11px; font-size: 12px; font-weight: 800; margin-bottom: 8px;
     }
-
-    .apply-head h2 {
-      font-size: 21px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-    }
-
-    .apply-head p {
-      margin-top: 3px;
-      font-size: 13px;
-      color: var(--muted);
-    }
-
-    .field { margin-bottom: 13px; }
-
-    .field label {
-      display: block;
-      font-size: 13px;
-      font-weight: 800;
-      margin-bottom: 6px;
-      color: var(--text);
-    }
-
+    .apply-head h2 { font-size: 22px; font-weight: 800; letter-spacing: -0.025em; color: var(--navy); }
+    .apply-head p { margin-top: 4px; font-size: 13.5px; color: var(--muted); }
+    .field { margin-bottom: 14px; }
+    .field label { display: block; font-size: 13px; font-weight: 800; margin-bottom: 7px; color: var(--ink); }
     .field input {
-      width: 100%;
-      padding: 13px 13px;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      font-size: 16px;
-      font-family: inherit;
-      background: #fbfdfc;
-      color: var(--text);
+      width: 100%; padding: 13px 14px; border: 1px solid var(--line); border-radius: 13px;
+      font-size: 16px; font-family: inherit; background: #fcfbf8; color: var(--ink);
     }
-
-    .field input:focus {
-      outline: 2px solid rgba(28, 178, 130, 0.35);
-      border-color: var(--primary);
-    }
-
-    .chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
+    .field input:focus { outline: 2px solid rgba(111, 143, 123, 0.35); border-color: var(--sage); }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
     .chip {
-      flex: 1 1 calc(50% - 4px);
-      background: #fbfdfc;
-      border: 1.5px solid var(--border);
-      border-radius: 12px;
-      padding: 12px 8px;
-      font-family: inherit;
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--text);
-      cursor: pointer;
-      transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+      flex: 1 1 calc(50% - 4px); background: #fcfbf8; border: 1.5px solid var(--line);
+      border-radius: 13px; padding: 12px 8px; min-height: 46px;
+      font-family: inherit; font-size: 14px; font-weight: 700; color: var(--ink);
+      cursor: pointer; transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
     }
-
-    .chip.on {
-      background: var(--primary);
-      border-color: var(--primary);
-      color: #fff;
-    }
-
-    .form-error {
-      display: none;
-      margin: -4px 0 10px;
-      font-size: 12.5px;
-      font-weight: 700;
-      color: var(--warn);
-    }
-
-    .sub-cta {
-      display: flex;
-      gap: 8px;
-      margin-top: 8px;
-    }
-
-    .sub-cta .btn { flex: 1; font-size: 13.5px; padding: 11px 8px; }
-
+    .chip.on { background: var(--navy); border-color: var(--navy); color: #fff; }
+    .form-error { display: none; margin: -4px 0 10px; font-size: 12.5px; font-weight: 700; color: var(--warn); }
+    .sub-cta { display: flex; gap: 8px; margin-top: 8px; }
+    .sub-cta .btn { flex: 1; font-size: 13.5px; padding: 11px 8px; min-height: 46px; }
     .copy-result {
-      display: none;
-      margin-top: 12px;
-      background: var(--surface-soft);
-      border-radius: 12px;
-      padding: 12px;
-      font-size: 13px;
-      color: var(--primary-dark);
+      display: none; margin-top: 12px; background: var(--sage-soft);
+      border-radius: 14px; padding: 12px; font-size: 13px; color: var(--navy);
     }
-
     .after-note {
-      margin-top: 10px;
-      background: #f3fbf7;
-      border-radius: 12px;
-      padding: 10px 12px;
-      font-size: 12.5px;
-      color: var(--primary-dark);
-      font-weight: 600;
+      margin-top: 12px; background: #f5f1e8; border-radius: 13px; padding: 11px 13px;
+      font-size: 12.5px; color: var(--sage-deep); font-weight: 600;
     }
+    .note { margin-top: 10px; font-size: 11.5px; line-height: 1.6; color: var(--muted); }
 
-    /* Steps */
-    .steps {
-      list-style: none;
-      display: grid;
-      gap: 8px;
-    }
+    /* ── Consent / privacy ────────────────── */
+    .consent-box { background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin: 4px 0 12px; }
+    .consent-label { display: flex; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 700; color: var(--ink); cursor: pointer; }
+    .consent-label input { width: 18px; height: 18px; accent-color: var(--sage-deep); flex: 0 0 auto; margin: 0; }
+    .consent-detail { margin-top: 8px; font-size: 11.5px; line-height: 1.65; color: var(--muted); }
+    .consent-detail p { margin: 0; }
+    .consent-detail a { color: var(--sage-deep); text-decoration: underline; }
 
+    /* ── Steps ────────────────────────────── */
+    .steps { list-style: none; display: grid; gap: 9px; }
     .steps li {
-      display: flex;
-      gap: 12px;
-      align-items: flex-start;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 13px 14px;
-      box-shadow: var(--shadow);
+      display: flex; gap: 12px; align-items: flex-start;
+      background: var(--surface); border: 1px solid var(--line);
+      border-radius: 16px; padding: 14px 15px; box-shadow: var(--shadow-soft);
     }
-
     .steps .num {
-      flex: 0 0 28px;
-      width: 28px;
-      height: 28px;
-      border-radius: 50%;
-      background: var(--primary);
-      color: #fff;
-      font-weight: 800;
-      font-size: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-top: 1px;
+      flex: 0 0 28px; width: 28px; height: 28px; border-radius: 50%;
+      background: var(--sage-soft); color: var(--sage-deep);
+      font-weight: 800; font-size: 14px; display: flex; align-items: center; justify-content: center; margin-top: 1px;
     }
-
-    .steps strong { display: block; font-size: 15px; font-weight: 800; letter-spacing: -0.01em; }
+    .steps strong { display: block; font-size: 15px; font-weight: 800; color: var(--navy); letter-spacing: -0.01em; }
     .steps p { font-size: 13px; color: var(--muted); margin-top: 2px; }
 
-    /* Trust badges */
-    .badges {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 10px;
+    /* ── Education ────────────────────────── */
+    .edu-grid { display: grid; gap: 10px; margin-top: 16px; }
+    .edu-card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 18px;
+      padding: 17px 16px; box-shadow: var(--shadow-soft);
     }
+    .edu-card b { display: block; font-size: 15.5px; font-weight: 800; color: var(--navy); letter-spacing: -0.02em; }
+    .edu-card span { display: block; margin-top: 6px; font-size: 13px; line-height: 1.6; color: var(--muted); }
 
-    .badge {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 14px 13px;
-      box-shadow: var(--shadow);
+    /* ── Trust / partners ─────────────────── */
+    .trust-photo { border-radius: 24px; overflow: hidden; box-shadow: var(--shadow); margin-bottom: 16px; background: var(--bg-soft); }
+    .trust-photo img { width: 100%; height: auto; aspect-ratio: 16 / 7; object-fit: cover; }
+    .trust-grid { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .trust-grid li {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+      padding: 14px 14px 13px; box-shadow: var(--shadow-soft);
     }
-
-    .badge b { display: block; font-size: 14px; font-weight: 800; letter-spacing: -0.01em; }
-    .badge span { display: block; margin-top: 3px; font-size: 12px; color: var(--muted); }
-
-    /* Image cards */
-    .media-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-      box-shadow: var(--shadow);
+    .trust-grid b { display: block; font-size: 14px; font-weight: 800; color: var(--navy); }
+    .trust-grid span { display: block; margin-top: 4px; font-size: 12px; line-height: 1.5; color: var(--muted); }
+    .partners { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 12px; }
+    .partners li {
+      background: var(--bg-soft); border-radius: 14px; padding: 13px 12px; text-align: center;
+      font-size: 14px; font-weight: 800; color: var(--navy);
     }
+    .partners small { display: block; margin-top: 2px; font-size: 11.5px; font-weight: 500; color: var(--muted); }
 
-    .media-card img {
-      width: 100%;
-      display: block;
-      cursor: zoom-in;
-    }
-
-    .media-caption {
-      padding: 14px 16px;
-      font-size: 13.5px;
-      color: var(--muted);
-      border-top: 1px solid var(--border);
-    }
-
-    .media-caption strong { color: var(--text); }
-
-    .stack-gap { display: grid; gap: 12px; }
-
-    /* Growth Comparison */
-    .growth-list {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 16px;
-      box-shadow: var(--shadow);
-      display: grid;
-      gap: 12px;
-    }
-
-    .growth-row { display: grid; gap: 6px; }
-
-    .growth-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      font-size: 14px;
-      font-weight: 700;
-    }
-
-    .growth-val.up { color: var(--primary); }
-    .growth-val.mid { color: #b7791f; }
-    .growth-val.flat { color: #64748b; }
-    .growth-val.down { color: var(--warn); }
-
-    .bar-bg {
-      height: 10px;
-      background: #edf2f0;
-      border-radius: 999px;
-      overflow: hidden;
-    }
-
-    .bar-fill { height: 100%; border-radius: 999px; }
-
-    /* Partners */
-    .partners {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 10px;
-    }
-
-    .partner-pill {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 13px 14px;
-      text-align: center;
-      font-weight: 700;
-      font-size: 14px;
-      box-shadow: var(--shadow);
-    }
-
-    .partner-pill small {
-      display: block;
-      font-size: 11.5px;
-      font-weight: 500;
-      color: var(--muted);
-      margin-top: 2px;
-    }
-
-    /* FAQ */
+    /* ── FAQ ──────────────────────────────── */
     .faq-list { display: grid; gap: 8px; }
-
-    .faq-item {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      overflow: hidden;
-    }
-
+    .faq-item { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
     .faq-q {
-      width: 100%;
-      background: none;
-      border: none;
-      padding: 15px 16px;
-      text-align: left;
-      font-size: 14.5px;
-      font-weight: 700;
-      color: var(--text);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      cursor: pointer;
-      font-family: inherit;
-      line-height: 1.4;
+      width: 100%; background: none; border: none; padding: 16px 16px;
+      text-align: left; font-size: 14.5px; font-weight: 700; color: var(--ink);
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+      cursor: pointer; font-family: inherit; line-height: 1.45;
     }
-
-    .faq-a {
-      display: none;
-      padding: 10px 16px 15px;
-      font-size: 13.5px;
-      color: var(--muted);
-      border-top: 1px solid #f0f5f2;
-    }
-
+    .faq-arrow { color: var(--sage); font-size: 13px; transition: transform 0.15s ease; flex: 0 0 auto; }
+    .faq-a { display: none; padding: 10px 16px 16px; font-size: 13.5px; line-height: 1.65; color: var(--muted); border-top: 1px solid var(--line-soft); }
     .faq-item.open .faq-a { display: block; }
     .faq-item.open .faq-arrow { transform: rotate(180deg); }
 
-    /* Final CTA */
+    /* ── Final CTA ────────────────────────── */
     .final-cta {
-      background: linear-gradient(145deg, var(--primary-dark) 0%, var(--primary) 70%, var(--accent) 100%);
-      color: #fff;
-      border-radius: 22px;
-      padding: 22px 18px;
-      box-shadow: 0 14px 32px rgba(9, 73, 54, 0.2);
+      background: linear-gradient(140deg, var(--navy-deep) 0%, var(--navy) 55%, #3a5a6c 100%);
+      color: #fff; border-radius: 26px; padding: 26px 20px;
+      box-shadow: 0 18px 40px rgba(26, 46, 61, 0.22);
     }
-
-    .final-cta h2 { font-size: 21px; font-weight: 800; letter-spacing: -0.02em; }
-    .final-cta p { margin: 5px 0 14px; font-size: 13.5px; color: rgba(255,255,255,.9); }
+    .final-cta h2 { font-size: clamp(21px, 3vw, 27px); font-weight: 800; letter-spacing: -0.025em; line-height: 1.3; }
+    .final-cta p { margin: 7px 0 16px; font-size: 13.5px; color: rgba(255, 255, 255, 0.88); }
     .final-cta .btn { margin-top: 8px; }
 
-    /* Bottom fixed bar */
+    /* ── Privacy / footer ─────────────────── */
+    .privacy-box {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 18px;
+      padding: 17px; font-size: 12px; line-height: 1.7; color: var(--muted);
+    }
+    .privacy-box p + p { margin-top: 8px; }
+    .privacy-box strong { color: var(--ink); }
+    .footer {
+      margin: 30px 2px 10px; padding: 18px 2px 0; border-top: 1px solid var(--line);
+      font-size: 12px; line-height: 1.7; color: var(--muted);
+    }
+    .footer strong { color: var(--ink); font-size: 13px; }
+    .footer a { color: var(--sage-deep); font-weight: 700; }
+
+    /* ── Bottom fixed bar ─────────────────── */
     .bottom-bar {
-      position: fixed;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      background: rgba(255, 255, 255, 0.95);
-      backdrop-filter: blur(10px);
-      border-top: 1px solid var(--border);
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+      background: rgba(250, 246, 239, 0.95); backdrop-filter: blur(12px);
+      border-top: 1px solid var(--line);
       padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
-      z-index: 40;
     }
-
-    .bottom-inner {
-      max-width: 960px;
-      margin: 0 auto;
-      display: flex;
-      gap: 8px;
-    }
-
-    .bottom-inner .btn {
-      padding: 12px 8px;
-      font-size: 13.5px;
-      white-space: nowrap;
-    }
-
+    .bottom-inner { max-width: 1040px; margin: 0 auto; display: flex; gap: 8px; }
+    .bottom-inner .btn { padding: 12px 8px; font-size: 13.5px; white-space: nowrap; min-height: 48px; }
     .bottom-inner .btn-primary { flex: 1.25; }
     .bottom-inner .btn-kakao { flex: 1; }
-    .bottom-inner .btn-outline { flex: 0.95; }
+    .bottom-inner .btn-outline { flex: 0.85; }
 
-    /* Modal for zoom */
-    .modal {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.85);
-      z-index: 99;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-    }
-
-    .modal.open { display: flex; }
-    .modal img { max-width: 100%; max-height: 90vh; border-radius: 12px; }
-
-    .note {
-      margin-top: 10px;
-      font-size: 11.5px;
-      line-height: 1.55;
-      color: var(--muted);
-      word-break: keep-all;
-    }
-
-    .footer {
-      margin: 26px 4px 8px;
-      padding: 16px 4px 0;
-      border-top: 1px solid var(--border);
-      font-size: 12px;
-      line-height: 1.65;
-      color: var(--muted);
-      word-break: keep-all;
-    }
-
-    .footer strong { color: var(--text); font-size: 13px; }
-    .footer p + p { margin-top: 2px; }
-
-    @media (min-width: 720px) {
-      .hero { padding: 36px 34px; }
-      .hero h1 { font-size: 33px; }
-      .cond-section { margin-top: 20px; }
-      .cond-head h2 { font-size: 24px; }
-      .cond-grid { grid-template-columns: repeat(3, 1fr); gap: 10px; }
-      .cond-card { padding: 15px 15px 14px; }
-      .cond-card strong { font-size: 18px; }
-      .cond-card span { font-size: 12.5px; }
+    /* ── Desktop ──────────────────────────── */
+    @media (min-width: 760px) {
+      .wrap { padding: 0 28px; }
+      .benefit-grid { grid-template-columns: repeat(3, 1fr); gap: 12px; }
+      .benefit-card { padding: 20px 18px 18px; }
+      .benefit-card .b-title { font-size: 18px; }
+      .benefit-card .b-desc { font-size: 13px; }
+      .split { grid-template-columns: 1fr 1fr; gap: 30px; }
       .targets { grid-template-columns: repeat(3, 1fr); }
+      .steps { grid-template-columns: repeat(4, 1fr); }
+      .edu-grid { grid-template-columns: repeat(3, 1fr); }
+      .trust-grid { grid-template-columns: repeat(4, 1fr); }
       .partners { grid-template-columns: repeat(4, 1fr); }
-      .badges { grid-template-columns: repeat(4, 1fr); }
-      .two-col {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 16px;
-        align-items: start;
-      }
+      .job-row { grid-template-columns: 104px 1fr; gap: 16px; }
+      .job-v { font-size: 14px; }
+      .section { margin-top: 64px; }
+      .apply-box { padding: 28px 28px 24px; }
+      .chip { flex: 1 1 0; }
+      .hero { padding-top: 26px; }
     }
-
-    /* 모집 요강 */
-    .job-list { display: grid; gap: 8px; }
-    .job-row { display: grid; grid-template-columns: 92px 1fr; gap: 10px; align-items: start; background: var(--surface); border: 1.5px solid var(--border); border-radius: 14px; padding: 12px 14px; }
-    .job-k { font-size: 12.5px; font-weight: 800; color: var(--primary); letter-spacing: -0.02em; line-height: 1.5; }
-    .job-v { font-size: 13px; font-weight: 600; color: var(--text); line-height: 1.55; word-break: keep-all; }
-    .job-v strong { font-weight: 800; }
-
-    /* 개인정보 동의 */
-    .consent-box { background: var(--surface-soft); border: 1px solid var(--border); border-radius: 14px; padding: 12px 14px; margin: 4px 0 12px; }
-    .consent-label { display: flex; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 700; color: var(--text); cursor: pointer; }
-    .consent-label input { width: 18px; height: 18px; accent-color: var(--primary); flex: 0 0 auto; margin: 0; }
-    .consent-detail { margin-top: 8px; font-size: 11.5px; line-height: 1.65; color: var(--muted); word-break: keep-all; }
-    .consent-detail p { margin: 0; }
-    .consent-detail a { color: var(--primary); text-decoration: underline; }
-
-    /* 개인정보처리방침 */
-    .privacy-box { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 16px; font-size: 12px; line-height: 1.7; color: var(--muted); word-break: keep-all; }
-    .privacy-box p + p { margin-top: 8px; }
-    .privacy-box strong { color: var(--text); }
+    @media (min-width: 900px) {
+      .hero { grid-template-columns: 1.04fr 1fr; gap: 44px; padding: 30px 0 12px; }
+      .topbar { padding: 22px 0 8px; }
+    }
+    @media (max-width: 360px) {
+      .benefit-grid { grid-template-columns: 1fr; }
+      .trust-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
-<body>
-  <div class="container">
-    <!-- Hero : 3-second hook -->
-    <section class="hero">
-      <div class="hero-badge">대전 · 헬스케어 라이프 GA 설계사(위촉직) 모집</div>
-      <h1>헬스케어 라이프<br /><span>GA 설계사를 모집합니다</span></h1>
-      <p>아이엠온잇 꿈잇다 GA와 함께 대전·전국 고객의 헬스케어·상조(라이프) 상품 상담을 담당할 설계사(위촉직)를 찾습니다. 경력이 없어도 교육 후 활동을 시작할 수 있습니다.</p>
-      <div class="hero-actions">
-        <a class="btn btn-yellow" href="#apply">지원서 작성하기 →</a>
-        <a class="btn btn-ghost" href="https://pf.kakao.com/_cuslxj" target="_blank" rel="noopener">💬 카톡으로 문의</a>
+<body id="top">
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="꿈잇다 GA 홈으로">
+        <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c0-6 3-10 9-12-1 6-4 10-9 12Z" fill="#6f8f7b"/><path d="M12 21C9 16 5 13 2 12c2 5 5 8 10 9Z" fill="#a8bfae"/></svg>
+        <b>꿈잇다 GA</b><small>아이엠온잇</small>
+      </a>
+      <a class="top-cta" href="#apply">지원하기</a>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" aria-label="모집 안내">
+      <div>
+        <span class="hero-kicker">대전 · 헬스케어 라이프 GA 설계사(위촉직) 모집</span>
+        <h1>헬스케어 라이프<br /><span class="hl">GA 설계사</span>를 모십니다</h1>
+        <p class="hero-desc">아이엠온잇 꿈잇다 GA와 함께 대전·전국 고객의 헬스케어·상조(라이프) 상품 상담을 담당할 설계사(위촉직)를 찾습니다. 경력이 없어도 1:1 교육·자료로 시작할 수 있습니다.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#apply">30초 지원서 작성하기 →</a>
+          <a class="btn btn-kakao" href="https://pf.kakao.com/_cuslxj" target="_blank" rel="noopener">카톡으로 문의</a>
+        </div>
+        <ul class="hero-facts">
+          <li>위촉직 모집 (정규직 채용 아님)</li>
+          <li>상담 후 결정 · 강요 없음</li>
+          <li>대전 거점 · 전국 지원</li>
+        </ul>
+        <p class="hero-sms"><a href="sms:01046468014?body=%5B%EA%BF%88%EC%9E%87%EB%8B%A4%20GA%20%EC%84%A4%EA%B3%84%EC%82%AC%20%EC%A7%80%EC%9B%90%5D%20%EC%83%81%EB%8B%B4%20%EC%8B%A0%EC%B2%AD%ED%95%A9%EB%8B%88%EB%8B%A4.">문자로 바로 문의하기 · 010-4646-8014</a></p>
       </div>
-      <div class="hero-trust">
-        <span>✔ 위촉직 모집 (정규직 채용 아님)</span>
-        <span>✔ 상담 후 결정 · 강요 없음</span>
-        <span>✔ 대전 거점</span>
+      <figure class="hero-photo">
+        <img src="images/photo_consult.jpg" alt="밝은 사무실에서 상담 자료를 함께 살펴보는 상담 장면" width="1200" height="675" fetchpriority="high" />
+      </figure>
+    </section>
+
+    <!-- 6 Benefits -->
+    <section class="section" aria-label="핵심 장점">
+      <div class="sec-head">
+        <h2>처음 시작하는 분들이<br />가장 먼저 확인하는 6가지</h2>
+        <p>지원 전에 궁금한 조건을 한눈에 확인해 보세요.</p>
+      </div>
+      <ul class="benefit-grid">
+        <li class="benefit-card">
+          <span class="b-title">신용 제한 <span class="b-x" aria-hidden="true">X</span></span>
+          <span class="b-desc">신용조회 부담 없이 지원할 수 있어요.</span>
+        </li>
+        <li class="benefit-card">
+          <span class="b-title">환수 걱정 <span class="b-x" aria-hidden="true">X</span></span>
+          <span class="b-desc">수수료 환수 걱정 없는 위촉 구조예요.</span>
+        </li>
+        <li class="benefit-card">
+          <span class="b-title">본업 병행 가능</span>
+          <span class="b-desc">활동 일정을 자유롭게 협의해요.</span>
+        </li>
+        <li class="benefit-card">
+          <span class="b-title">투명한 위촉직 정산</span>
+          <span class="b-desc">계약 체결 2주 후부터 매주 정산해요.</span>
+        </li>
+        <li class="benefit-card">
+          <span class="b-title">1:1 교육·자료 지원</span>
+          <span class="b-desc">처음이어도 교육 후 바로 활동할 수 있어요.</span>
+        </li>
+        <li class="benefit-card">
+          <span class="b-title">자격시험 <span class="b-x" aria-hidden="true">X</span></span>
+          <span class="b-desc">별도 자격시험 없이 교육 후 시작해요.</span>
+        </li>
+      </ul>
+      <p class="benefit-note">※ 세부 수수료·정산·교육 조건은 상담 시 투명하게 안내해 드립니다.</p>
+    </section>
+
+    <!-- What we do -->
+    <section class="section" aria-label="하는 일">
+      <div class="split">
+        <figure>
+          <img src="images/photo_team.jpg" alt="밝은 사무실에서 함께 자료를 살펴보는 팀" width="1200" height="675" loading="lazy" />
+        </figure>
+        <div>
+          <h2>헬스케어와 라이프,<br />고객 곁에서 함께합니다</h2>
+          <p>상품을 고객의 상황에 맞게 알기 쉽게 안내하고, 상담부터 계약 진행까지 함께하는 일입니다.</p>
+          <ul class="dot-list">
+            <li><span><b>상품 상담</b> — 헬스케어·상조(라이프) 상품을 고객에게 맞게 안내</span></li>
+            <li><span><b>고객 관리</b> — 상담 이후 계약 진행과 사후 관리를 함께</span></li>
+            <li><span><b>1:1 교육·자료</b> — 상품 이해부터 상담 흐름까지 자료로 지원</span></li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <!-- 모집 요강 (채용 정보 5요소) -->
-    <section class="cond-section" aria-label="모집 요강">
-      <div class="cond-head">
-        <h2>모집 요강 <span>채용 정보</span></h2>
-        <span class="cond-count">5가지 확인</span>
+    <section class="section" aria-label="모집 요강">
+      <div class="sec-head">
+        <h2>모집 요강</h2>
+        <p>아래 5가지를 확인한 뒤 지원해 주세요.</p>
       </div>
-      <div class="job-list">
+      <div class="job-card">
         <div class="job-row"><span class="job-k">회사 / 사업자명</span><span class="job-v"><strong>아이엠온잇</strong> (브랜드명: 꿈잇다 GA)</span></div>
         <div class="job-row"><span class="job-k">모집 직무</span><span class="job-v"><strong>헬스케어 라이프 GA 설계사</strong> — 헬스케어·상조(라이프) 상품 상담, 고객 관리, 계약 진행</span></div>
         <div class="job-row"><span class="job-k">근무 형태</span><span class="job-v"><strong>위촉직</strong> · 대전 거점 활동 (대면 상담 중심, 활동 일정 협의)</span></div>
@@ -798,12 +480,11 @@
       <p class="cond-note">※ 본 모집은 보험설계사 위촉(파트너) 모집으로, 정규직·비정규직 직원 채용과 무관합니다. 세부 조건은 상담 시 안내해 드립니다.</p>
     </section>
 
-    <!-- Target hooks -->
-    <section class="section">
-      <div class="section-head">
-        <div class="section-eyebrow">START YOUR WAY</div>
-        <h2 class="section-title">지금 상황에 맞게 시작하세요</h2>
-        <p class="section-desc">내 상황을 누르면 30초 지원서에 자동으로 선택돼요.</p>
+    <!-- Targets -->
+    <section class="section" aria-label="지원 유형">
+      <div class="sec-head">
+        <h2>지금 상황에 맞게 시작하세요</h2>
+        <p>내 상황을 누르면 30초 지원서에 자동으로 선택돼요.</p>
       </div>
       <div class="targets">
         <button type="button" class="target" data-t="경력단절 후 재도전" onclick="pickTarget(this)">
@@ -827,11 +508,11 @@
       </div>
     </section>
 
-    <!-- 30초 3칸 간편 지원 -->
-    <section class="section" id="apply">
+    <!-- 30초 간편 지원 -->
+    <section class="section" id="apply" aria-label="간편 상담 신청">
       <div class="apply-box">
         <div class="apply-head">
-          <span class="apply-time">⏱ 30초면 충분해요</span>
+          <span class="apply-time">30초면 충분해요</span>
           <h2>간편 상담 신청</h2>
           <p>3가지만 남겨주시면 영업일 기준 24시간 이내에 연락드립니다.</p>
         </div>
@@ -871,11 +552,11 @@
 
         <div class="form-error" id="formError"></div>
 
-        <button type="button" class="btn btn-primary btn-block" onclick="sendSms()">📩 30초 지원하고 상담받기</button>
+        <button type="button" class="btn btn-primary btn-block" onclick="sendSms()">30초 지원하고 상담받기</button>
 
         <div class="sub-cta">
-          <a class="btn btn-kakao" href="https://pf.kakao.com/_cuslxj" target="_blank" rel="noopener">💬 카톡 채널 상담</a>
-          <button type="button" class="btn btn-outline" onclick="copyApply()">📝 문구만 복사</button>
+          <a class="btn btn-kakao" href="https://pf.kakao.com/_cuslxj" target="_blank" rel="noopener">카톡 채널 상담</a>
+          <button type="button" class="btn btn-outline" onclick="copyApply()">문구만 복사</button>
         </div>
 
         <div class="copy-result" id="copyResult"></div>
@@ -885,10 +566,9 @@
     </section>
 
     <!-- Process -->
-    <section class="section">
-      <div class="section-head">
-        <div class="section-eyebrow">HOW IT WORKS</div>
-        <h2 class="section-title">지원하면 이렇게 진행돼요</h2>
+    <section class="section" aria-label="진행 절차">
+      <div class="sec-head">
+        <h2>지원하면 이렇게 진행돼요</h2>
       </div>
       <ol class="steps">
         <li><span class="num">1</span><div><strong>30초 지원 · 카톡 상담</strong><p>시작 유형, 성함, 연락처만 남겨주세요.</p></div></li>
@@ -898,39 +578,51 @@
       </ol>
     </section>
 
-    <!-- Trust badges -->
-    <section class="section">
-      <div class="section-head">
-        <div class="section-eyebrow">TRUST</div>
-        <h2 class="section-title">꿈잇다 GA를 먼저 확인해 보세요</h2>
+    <!-- Education -->
+    <section class="section" aria-label="1:1 교육·자료 지원">
+      <div class="split">
+        <div>
+          <h2>처음이어도 괜찮습니다,<br />1:1 교육·자료로 함께합니다</h2>
+          <p>상품의 기본부터 상담 흐름까지, 혼자가 아닌 1:1로 차근차근 안내해 드립니다.</p>
+          <p class="note">※ 본업이 있어도 활동 일정을 자유롭게 협의할 수 있어요.</p>
+        </div>
+        <figure>
+          <img src="images/photo_mentoring.jpg" alt="밝은 책상에서 교육 자료를 함께 살펴보는 1:1 멘토링 모습" width="1200" height="675" loading="lazy" />
+        </figure>
       </div>
-      <div class="badges">
-        <div class="badge"><b>📍 대전 거점</b><span>대전 전역·전국에서도 지원할 수 있어요</span></div>
-        <div class="badge"><b>⚖️ 위촉직 모집</b><span>정규직·비정규직 직원 채용과 무관합니다</span></div>
-        <div class="badge"><b>🤝 상담 후 결정</b><span>조건을 먼저 안내하고, 강요하지 않습니다</span></div>
-        <div class="badge"><b>🛡️ 제휴 네트워크</b><span>태양라이프·더좋은라이프·트래블뱅크·Kohlen</span></div>
+      <div class="edu-grid">
+        <div class="edu-card"><b>단계별 교육</b><span>헬스케어·라이프 상품의 기본부터 상담 흐름까지 차근차근 배웁니다.</span></div>
+        <div class="edu-card"><b>1:1 밀착 지원</b><span>궁금한 점은 바로 물어보고, 첫 상담부터 함께합니다.</span></div>
+        <div class="edu-card"><b>투명한 정산 안내</b><span>수수료·정산 조건을 먼저 안내하고, 계약 체결 2주 후부터 매주 정산합니다.</span></div>
       </div>
     </section>
 
-    <!-- Partners -->
-    <section class="section">
-      <div class="section-head">
-        <div class="section-eyebrow">PARTNERS</div>
-        <h2 class="section-title">제휴 네트워크</h2>
+    <!-- Trust -->
+    <section class="section" aria-label="꿈잇다 GA 소개">
+      <div class="sec-head">
+        <h2>꿈잇다 GA를 먼저 확인해 보세요</h2>
       </div>
-      <div class="partners">
-        <div class="partner-pill">태양라이프<small>라이프·상조 제휴</small></div>
-        <div class="partner-pill">더좋은라이프<small>라이프·상조 제휴</small></div>
-        <div class="partner-pill">트래블뱅크<small>크루즈여행 전문기업</small></div>
-        <div class="partner-pill">Kohlen<small>헬스케어 파트너</small></div>
-      </div>
+      <figure class="trust-photo">
+        <img src="images/photo_lounge.jpg" alt="햇살 드는 밝고 차분한 사무실 라운지" width="1200" height="675" loading="lazy" />
+      </figure>
+      <ul class="trust-grid">
+        <li><b>대전 거점</b><span>대전 전역·전국에서도 지원할 수 있어요</span></li>
+        <li><b>위촉직 모집</b><span>정규직·비정규직 직원 채용과 무관합니다</span></li>
+        <li><b>상담 후 결정</b><span>조건을 먼저 안내하고, 강요하지 않습니다</span></li>
+        <li><b>제휴 네트워크</b><span>태양라이프·더좋은라이프·트래블뱅크·Kohlen</span></li>
+      </ul>
+      <ul class="partners" aria-label="제휴 네트워크">
+        <li>태양라이프<small>라이프·상조 제휴</small></li>
+        <li>더좋은라이프<small>라이프·상조 제휴</small></li>
+        <li>트래블뱅크<small>크루즈여행 전문기업</small></li>
+        <li>Kohlen<small>헬스케어 파트너</small></li>
+      </ul>
     </section>
 
     <!-- FAQ -->
-    <section class="section">
-      <div class="section-head">
-        <div class="section-eyebrow">FAQ</div>
-        <h2 class="section-title">자주 묻는 질문</h2>
+    <section class="section" aria-label="자주 묻는 질문">
+      <div class="sec-head">
+        <h2>자주 묻는 질문</h2>
       </div>
       <div class="faq-list">
         <div class="faq-item">
@@ -961,20 +653,19 @@
     </section>
 
     <!-- Final CTA -->
-    <section class="section">
+    <section class="section" aria-label="지원 안내">
       <div class="final-cta">
-        <h2>고민만 하지 말고, 30초면 확인할 수 있어요</h2>
+        <h2>고민만 하지 말고,<br />30초면 확인할 수 있어요</h2>
         <p>지원 후 영업일 기준 24시간 이내에 연락드립니다. 대전 거점.</p>
-        <a class="btn btn-yellow btn-block" href="#apply">지원서 작성하기 →</a>
-        <a class="btn btn-ghost btn-block" href="https://pf.kakao.com/_cuslxj" target="_blank" rel="noopener">💬 카톡 채널로 상담하기</a>
+        <a class="btn btn-gold btn-block" href="#apply">30초 지원서 작성하기 →</a>
+        <a class="btn btn-ghost btn-block" href="https://pf.kakao.com/_cuslxj" target="_blank" rel="noopener">카톡 채널로 상담하기</a>
       </div>
     </section>
 
     <!-- 개인정보처리방침 -->
-    <section class="section" id="privacy">
-      <div class="section-head">
-        <div class="section-eyebrow">PRIVACY</div>
-        <h2 class="section-title">개인정보처리방침</h2>
+    <section class="section" id="privacy" aria-label="개인정보처리방침">
+      <div class="sec-head">
+        <h2>개인정보처리방침</h2>
       </div>
       <div class="privacy-box">
         <p><strong>1. 개인정보 수집·이용 목적</strong><br />상담 신청 접수, 본인 확인, 상담 및 안내 연락</p>
@@ -993,22 +684,17 @@
       <p>연락처: 010-4646-8014 · 카카오톡 채널: pf.kakao.com/_cuslxj</p>
       <p>브랜드명 꿈잇다 GA는 아이엠온잇이 운영하는 브랜드입니다.</p>
       <p>※ 본 모집은 보험설계사 위촉(파트너) 모집으로, 정규직·비정규직 직원 채용과 무관합니다.</p>
-      <p><a href="#privacy" style="color:var(--primary);font-weight:700;">개인정보처리방침</a></p>
+      <p><a href="#privacy">개인정보처리방침</a></p>
     </footer>
   </div>
 
   <!-- Fixed Bottom Bar -->
   <div class="bottom-bar">
     <div class="bottom-inner">
-      <a class="btn btn-primary" href="#apply">📝 30초 지원</a>
-      <a class="btn btn-kakao" href="https://pf.kakao.com/_cuslxj" target="_blank" rel="noopener">💬 카톡 상담</a>
-      <a class="btn btn-outline" href="tel:010-4646-8014">📞 전화</a>
+      <a class="btn btn-primary" href="#apply">30초 지원</a>
+      <a class="btn btn-kakao" href="https://pf.kakao.com/_cuslxj" target="_blank" rel="noopener">카톡 상담</a>
+      <a class="btn btn-outline" href="tel:010-4646-8014">전화</a>
     </div>
-  </div>
-
-  <!-- Zoom Modal -->
-  <div class="modal" id="modal" onclick="this.classList.remove('open')">
-    <img id="modalImg" src="" alt="확대 이미지" />
   </div>
 
   <script>
@@ -1049,11 +735,6 @@
       btn.parentElement.classList.toggle('open');
     }
 
-    function zoomImg(src) {
-      document.getElementById('modalImg').src = src;
-      document.getElementById('modal').classList.add('open');
-    }
-
     function showError(msg) {
       var el = document.getElementById('formError');
       el.textContent = msg;
@@ -1089,7 +770,7 @@
       var msg = buildMsg();
       var box = document.getElementById('copyResult');
       box.style.display = 'block';
-      box.innerHTML = '<div style="font-weight:700;margin-bottom:6px;">문자 앱이 안 열리면 아래 버튼을 누르거나, 문구를 복사해 010-4646-8014로 보내주세요:</div><a class="btn btn-primary" style="width:100%;margin-bottom:8px;font-size:14px;padding:11px;" href="sms:01046468014?body=' + encodeURIComponent(msg) + '">📩 문자 앱 열기 (010-4646-8014)</a><pre style="white-space:pre-wrap;font-family:inherit;background:#fff;padding:10px;border-radius:8px;border:1px solid #cce3d8;user-select:all;-webkit-user-select:all;">' + msg + '</pre>';
+      box.innerHTML = '<div style="font-weight:700;margin-bottom:6px;">문자 앱이 안 열리면 아래 버튼을 누르거나, 문구를 복사해 010-4646-8014로 보내주세요:</div><a class="btn btn-primary" style="width:100%;margin-bottom:8px;font-size:14px;padding:11px;min-height:46px;" href="sms:01046468014?body=' + encodeURIComponent(msg) + '">문자 앱 열기 (010-4646-8014)</a><pre style="white-space:pre-wrap;font-family:inherit;background:#fff;padding:10px;border-radius:8px;border:1px solid #d8e2d9;user-select:all;-webkit-user-select:all;">' + msg + '</pre>';
       var a = document.createElement('a');
       a.href = 'sms:01046468014?body=' + encodeURIComponent(msg);
       document.body.appendChild(a);
@@ -1101,7 +782,7 @@
       var msg = buildMsg();
       var box = document.getElementById('copyResult');
       box.style.display = 'block';
-      box.innerHTML = '<div style="font-weight:700;margin-bottom:6px;">아래 문구를 길게 눌러 복사한 뒤, 문자(010-4646-8014) 또는 카톡(imonits)으로 보내주세요:</div><pre style="white-space:pre-wrap;font-family:inherit;background:#fff;padding:10px;border-radius:8px;border:1px solid #cce3d8;user-select:all;-webkit-user-select:all;">' + msg + '</pre>';
+      box.innerHTML = '<div style="font-weight:700;margin-bottom:6px;">아래 문구를 길게 눌러 복사한 뒤, 문자(010-4646-8014) 또는 카톡(imonits)으로 보내주세요:</div><pre style="white-space:pre-wrap;font-family:inherit;background:#fff;padding:10px;border-radius:8px;border:1px solid #d8e2d9;user-select:all;-webkit-user-select:all;">' + msg + '</pre>';
     }
 
     /* 광고 소재별 랜딩 파라미터: ?t=1|2|3 (또는 career|balance|full) → 시작 유형 자동 선택 */
