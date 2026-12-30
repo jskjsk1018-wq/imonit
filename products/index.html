@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>꿈잇다 GA 상품 안내 | 가전 · 헬스케어 · 침구 · 여행 한눈에</title>
+<meta name="description" content="꿈잇다 GA 상품별 구좌·월 납입금·총 납입금·가전 선택·전환서비스·만기 100% 환급 조건을 한눈에 정리했습니다." />
+<meta name="theme-color" content="#07192b" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230a1b34'/%3E%3Cpath d='M12 19c0-5 2.5-8.5 7.5-10-.8 5-3.3 8.3-7.5 10Z' fill='%2334d399'/%3E%3Cpath d='M12 19c-2.4-4-5.6-6.5-8-7.5 1.7 4.2 4.2 6.7 8 7.5Z' fill='%23ecd292'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="꿈잇다 GA 상품 안내" />
+<meta property="og:description" content="가전 · 헬스케어 · 침구 · 온열매트 · 여행 — 상품별 구좌와 혜택 한눈에." />
+<meta property="og:url" content="https://jskjsk1018-wq.github.io/imonit/products/" />
+<meta name="twitter:card" content="summary_large_image" />
+<style>
+:root{
+  --bg:#07192b; --bg-deep:#05131f; --card:#0b2239; --card-2:#0e2943;
+  --surface:rgba(255,255,255,.05); --surface-2:rgba(255,255,255,.08);
+  --line:rgba(255,255,255,.11); --line-soft:rgba(255,255,255,.07);
+  --ink:#fff; --muted:#a9bccf; --muted-2:#8ea4b9;
+  --emerald:#34d399; --emerald-deep:#10b981; --emerald-ink:#06281d;
+  --gold:#ecd292; --gold-soft:#f6e3b4; --gold-deep:#c9a45c;
+  --sky:#7dd3fc; --kakao:#fee500; --kakao-ink:#1c1c1c; --radius:24px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html,body{overflow-x:clip}
+body{
+  font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  background:
+    radial-gradient(820px 480px at 88% -6%, rgba(52,211,153,.17), transparent 62%),
+    radial-gradient(680px 420px at -8% 18%, rgba(236,210,146,.09), transparent 62%),
+    radial-gradient(700px 500px at 50% 108%, rgba(16,185,129,.12), transparent 65%),
+    var(--bg);
+  background-attachment:fixed;
+  color:var(--ink);line-height:1.55;letter-spacing:-.015em;word-break:keep-all;
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:calc(84px + env(safe-area-inset-bottom));
+}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+
+/* header */
+.topbar{position:sticky;top:0;z-index:60;background:rgba(7,25,43,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line-soft)}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px;max-width:1080px;margin:0 auto;padding:0 18px}
+.brand{display:inline-flex;align-items:center;gap:8px;min-width:0}
+.brand svg{flex:0 0 auto}
+.brand b{font-size:17px;font-weight:800;letter-spacing:-.03em;white-space:nowrap}
+.brand small{font-size:11px;font-weight:600;color:var(--muted-2);margin-left:2px;white-space:nowrap}
+.top-cta{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:0 15px;border-radius:999px;background:var(--kakao);color:var(--kakao-ink);font-weight:800;font-size:13px;white-space:nowrap}
+
+/* hero */
+.hero{padding:18px 0 6px}
+.hero-img{border-radius:26px;overflow:hidden;border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.35);max-width:920px;margin:0 auto}
+.hero-img img{width:100%}
+.hero-copy{max-width:920px;margin:20px auto 0;padding:0 2px}
+.hero-copy h1{font-size:clamp(26px,5.6vw,40px);font-weight:800;letter-spacing:-.04em;line-height:1.22}
+.hero-copy h1 em{font-style:normal;color:var(--emerald)}
+.hero-copy p{margin-top:10px;color:var(--muted);font-size:15px}
+.hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:52px;padding:0 22px;border-radius:16px;font-weight:800;font-size:15.5px;letter-spacing:-.02em}
+.btn-kakao{background:var(--kakao);color:var(--kakao-ink);flex:1 1 220px;box-shadow:0 10px 24px rgba(254,229,0,.14)}
+.btn-ghost{border:1px solid var(--line);color:#e6eef6;flex:0 1 auto;background:var(--surface)}
+
+/* quick nav */
+.qnav{display:flex;gap:8px;overflow-x:auto;padding:18px 0 4px;scrollbar-width:none}
+.qnav::-webkit-scrollbar{display:none}
+.qnav a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:38px;padding:0 15px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:13px;font-weight:700;color:#d7e4f1;white-space:nowrap}
+
+/* section title */
+.sec{margin-top:34px;scroll-margin-top:66px}
+.banner{border-radius:22px;overflow:hidden;border:1px solid var(--line);max-width:920px;margin:0 auto}
+.banner img{width:100%}
+.sec-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;max-width:920px;margin:16px auto 2px;padding:0 2px}
+.sec-no{font-size:12px;font-weight:800;color:var(--emerald);letter-spacing:.08em}
+.sec-head h2{font-size:clamp(20px,4.4vw,26px);font-weight:800;letter-spacing:-.03em}
+.sec-head p{width:100%;color:var(--muted-2);font-size:13.5px;margin-top:-2px}
+
+/* compare table */
+.compare{margin-top:26px;scroll-margin-top:66px}
+.sec-title{font-size:clamp(20px,4.4vw,26px);font-weight:800;letter-spacing:-.03em}
+.sec-sub{color:var(--muted);font-size:14px;margin-top:4px}
+.tbl-scroll{margin-top:12px;border:1px solid var(--line);border-radius:20px;overflow-x:auto;background:rgba(11,34,57,.72);-webkit-overflow-scrolling:touch}
+table.cmp{width:100%;min-width:720px;border-collapse:collapse;font-size:13px}
+table.cmp th,table.cmp td{padding:11px 12px;text-align:left;border-bottom:1px solid var(--line-soft);white-space:nowrap}
+table.cmp th{font-size:11.5px;font-weight:700;color:var(--muted-2);background:rgba(255,255,255,.03)}
+table.cmp td:first-child{font-weight:700;color:#fff}
+table.cmp td:first-child a{border-bottom:1px dashed rgba(255,255,255,.25)}
+table.cmp td{color:#cfe0ef}
+table.cmp tr:last-child td{border-bottom:0}
+
+/* product card */
+.prod{max-width:920px;margin:16px auto 0;border:1px solid var(--line);border-radius:24px;overflow:hidden;
+  background:linear-gradient(180deg,rgba(255,255,255,.065),rgba(255,255,255,.025));scroll-margin-top:66px}
+.prod-head{position:relative;padding:20px 20px 14px;background:radial-gradient(420px 220px at 100% 0%, rgba(52,211,153,.16), transparent 70%)}
+.tags{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.t-brand{font-size:11.5px;font-weight:700;color:#d7e4f1;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+.t-refund{font-size:11.5px;font-weight:800;color:var(--emerald-ink);padding:4px 10px;border-radius:999px;background:var(--emerald)}
+.t-num{margin-left:auto;font-size:12px;font-weight:800;color:var(--muted-2);letter-spacing:.06em}
+.prod-head h3{font-size:clamp(21px,4.6vw,29px);font-weight:800;letter-spacing:-.035em;margin-top:10px;line-height:1.25}
+.lead{margin-top:6px;color:var(--muted);font-size:14px;line-height:1.5}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);background:var(--line-soft);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);gap:1px}
+.kpis>div{background:#0a2138;padding:13px 12px 12px}
+.kpis dt{font-size:11px;font-weight:600;color:var(--muted-2);letter-spacing:-.01em}
+.kpis dd{margin-top:3px;font-size:clamp(17px,4.4vw,24px);font-weight:800;letter-spacing:-.03em;color:#fff;line-height:1.2}
+.kpis dd small{font-size:.58em;font-weight:600;color:var(--muted);margin-left:2px;letter-spacing:0}
+.ksub{margin-top:4px;font-size:10.5px;color:var(--muted-2);line-height:1.35}
+
+/* unit options */
+.units{display:grid;gap:8px;padding:14px 20px 2px}
+.unit{display:grid;grid-template-columns:auto 1fr;grid-template-areas:"g m" "g t" "n n";gap:1px 10px;padding:11px 13px;border:1px solid var(--line-soft);border-radius:14px;background:rgba(255,255,255,.03)}
+.u-g{grid-area:g;align-self:start;font-size:12px;font-weight:800;color:var(--emerald-ink);background:var(--emerald);padding:4px 9px;border-radius:999px;margin-top:1px}
+.u-m{grid-area:m;font-size:14.5px;font-weight:800;color:#fff;letter-spacing:-.02em}
+.u-t{grid-area:t;font-size:12.5px;color:var(--muted);font-weight:600}
+.u-n{grid-area:n;margin-top:5px;font-size:12px;color:#c4d5e5;line-height:1.45}
+
+/* chips */
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:14px 20px 2px}
+.chips span{font-size:11.5px;font-weight:600;color:#cfe0ef;padding:4px 10px;border-radius:999px;background:rgba(52,211,153,.10);border:1px solid rgba(52,211,153,.22)}
+
+/* promo */
+.promo{display:flex;flex-direction:column;gap:4px;margin:14px 20px 0;padding:13px 15px;border-radius:16px;background:linear-gradient(135deg,rgba(236,210,146,.16),rgba(236,210,146,.04));border:1px solid rgba(236,210,146,.35)}
+.promo b{font-size:12px;font-weight:800;color:var(--gold);letter-spacing:.02em}
+.promo span{font-size:13.5px;color:#f2f5f9}
+.promo strong{color:var(--gold-soft)}
+.promo small{font-size:11px;color:var(--muted-2)}
+
+/* tabs */
+.tabs{display:flex;gap:8px;padding:16px 20px 0;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;min-height:38px;padding:0 15px;border-radius:999px;border:1px solid var(--line);color:var(--muted);font-weight:700;font-size:13px;white-space:nowrap}
+.tab small{font-weight:600;font-size:11px;opacity:.8;margin-left:2px}
+.tab[aria-selected="true"]{background:var(--emerald);color:var(--emerald-ink);border-color:transparent}
+.tab[aria-selected="true"] small{opacity:.75}
+.panel{display:none;padding:13px 20px 0}
+.panel.active{display:block}
+.appl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:5px 12px}
+.appl{display:flex;gap:7px;align-items:flex-start;font-size:12.5px;line-height:1.42;color:#e2ecf5}
+.appl i{flex:0 0 auto;width:6px;height:6px;border-radius:50%;margin-top:5px}
+.legend{display:flex;align-items:center;gap:5px;padding:12px 20px 0;font-size:11px;color:var(--muted-2)}
+.legend i{width:6px;height:6px;border-radius:50%;margin-left:8px}
+.legend i:first-child{margin-left:0}
+
+/* kohlen table */
+.kohlen-wrap{padding:14px 20px 0;overflow-x:auto}
+.ktbl{width:100%;min-width:460px;border-collapse:collapse;font-size:12.5px}
+.ktbl th,.ktbl td{padding:9px 8px;text-align:left;border-bottom:1px solid var(--line-soft);white-space:nowrap}
+.ktbl th{font-size:11px;color:var(--muted-2);font-weight:700}
+.ktbl td{color:#dbe8f4}
+.ktbl td b{color:#fff}
+.knote{margin-top:8px;font-size:11.5px;color:var(--muted-2)}
+
+/* details */
+.more{margin-top:14px;border-top:1px solid var(--line-soft);padding:0 20px}
+.more summary{display:flex;align-items:center;justify-content:space-between;padding:14px 0;list-style:none;font-weight:800;font-size:13.5px;color:var(--emerald)}
+.more summary::-webkit-details-marker{display:none}
+.more summary i{width:22px;height:22px;border-radius:50%;border:1px solid rgba(52,211,153,.4);display:grid;place-items:center;font-style:normal}
+.more summary i::before{content:"+";font-size:15px;line-height:1;font-weight:700}
+.more[open] summary i::before{content:"–"}
+.spec{display:grid;grid-template-columns:78px 1fr;gap:8px 12px;padding:2px 0 16px;font-size:12.5px}
+.spec dt{color:var(--muted-2);font-weight:700;line-height:1.5}
+.spec dd{color:#dbe8f4;line-height:1.55}
+
+.prod-cta{display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;margin:0 20px 18px;border-radius:14px;background:rgba(254,229,0,.10);border:1px solid rgba(254,229,0,.35);color:#fef3b0;font-weight:800;font-size:13.5px;letter-spacing:-.02em}
+.prod-cta span{color:var(--kakao)}
+
+/* notice + final cta */
+.notes{max-width:920px;margin:34px auto 0;padding:18px 20px;border:1px solid var(--line-soft);border-radius:20px;background:var(--surface);font-size:12.5px;color:var(--muted);line-height:1.65}
+.notes b{display:block;color:#fff;font-size:14px;margin-bottom:6px}
+.notes li{margin-top:4px;margin-left:16px}
+.final{max-width:920px;margin:22px auto 0;padding:26px 20px;border-radius:24px;text-align:center;border:1px solid rgba(236,210,146,.3);background:radial-gradient(500px 220px at 50% 0%, rgba(236,210,146,.14), transparent 70%),rgba(11,34,57,.75)}
+.final h2{font-size:clamp(20px,4.6vw,28px);font-weight:800;letter-spacing:-.03em}
+.final p{margin-top:8px;color:var(--muted);font-size:14px}
+.final .btn{margin-top:16px;width:100%;max-width:420px}
+footer{max-width:920px;margin:26px auto 0;padding:18px 2px 30px;font-size:11.5px;color:var(--muted-2);line-height:1.6;text-align:center}
+
+/* bottom sticky bar (mobile) */
+.bottom-bar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(7,25,43,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line-soft)}
+.bottom-bar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:16px;background:var(--kakao);color:var(--kakao-ink);font-weight:800;font-size:15px}
+
+@media (min-width:720px){
+  .wrap{padding:0 24px}
+  .hero{padding-top:26px}
+  .hero-copy{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+  .hero-copy h1{flex:1 1 420px}
+  .hero-cta{margin-top:0;flex:0 0 auto}
+  .btn-kakao{flex:0 0 auto}
+  .kpis>div{padding:16px 18px}
+  .units{grid-template-columns:1fr}
+  .appl-grid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+  .bottom-bar{display:none}
+  body{padding-bottom:30px}
+  .spec{grid-template-columns:108px 1fr;font-size:13px}
+  .kohlen-wrap{padding:16px 20px 0}
+}
+@media (max-width:420px){
+  .kpis{grid-template-columns:repeat(3,1fr)}
+  .kpis>div{padding:12px 9px}
+  .kpis dd{font-size:16px}
+  .prod-head{padding:18px 16px 12px}
+  .units,.chips,.tabs,.panel,.legend,.more,.kohlen-wrap{padding-left:16px;padding-right:16px}
+  .promo{margin-left:16px;margin-right:16px}
+  .prod-cta{margin-left:16px;margin-right:16px}
+  .spec{grid-template-columns:70px 1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top" aria-label="꿈잇다 GA 상품 안내">
+      <svg width='24' height='24' viewBox='0 0 24 24' aria-hidden='true'><rect width='24' height='24' rx='7' fill='%230a1b34'/><path d='M12 19c0-5 2.5-8.5 7.5-10-.8 5-3.3 8.3-7.5 10Z' fill='%2334d399'/><path d='M12 19c-2.4-4-5.6-6.5-8-7.5 1.7 4.2 4.2 6.7 8 7.5Z' fill='%23ecd292'/></svg>
+      <b>꿈잇다 GA</b><small>상품 안내</small>
+    </a>
+    <a class="top-cta" href="https://open.kakao.com/o/se1BCG3i" target="_blank" rel="noopener">카톡 상담</a>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+
+  <section class="hero">
+    <div class="hero-img"><img src="img/hero.jpg" alt="꿈잇다 GA 상품 안내 — 상품별 구좌·혜택 한눈에" /></div>
+    <div class="hero-copy">
+      <h1>상품별 구좌와 혜택,<br/><em>한눈에</em> 보기</h1>
+      <p>가전 · 헬스케어 · 침구 · 온열매트 · 여행<br/>전환서비스 미사용 시 <b>만기 100% 환급</b></p>
+      <div class="hero-cta">
+        <a class="btn btn-kakao" href="https://open.kakao.com/o/se1BCG3i" target="_blank" rel="noopener">카카오톡 오픈채팅 상담</a>
+        <a class="btn btn-ghost" href="#compare">상품 비교 보기 ↓</a>
+      </div>
+    </div>
+  </section>
+
+  <nav class="qnav" aria-label="빠른 이동">
+    <a href="#compare">한눈에 비교</a>
+    <a href="#sec-appliance">가전 · 라이프</a>
+    <a href="#sec-care">헬스케어</a>
+    <a href="#sec-travel">여행</a>
+    <a href="#sec-living">침구 · 온열매트</a>
+  </nav>
+
+  <section class="compare" id="compare">
+    <h2 class="sec-title">한눈에 비교</h2>
+    <p class="sec-sub">상품별 월 납입금 · 납입 횟수 · 총 납입금 · 구좌</p>
+    <div class="tbl-scroll" tabindex="0" aria-label="상품 비교표 (좌우로 밀어서 보기)">
+      <table class="cmp">
+        <thead><tr><th>상품</th><th>브랜드</th><th>월 납입금 (원)</th><th>납입</th><th>총 납입금 (원)</th><th>구좌</th></tr></thead>
+        <tbody>
+<tr><td><a href="#special">TY 스페셜 라이프 케어 라이트</a></td><td>TY라이프</td><td>38,000 / 76,000 / 114,000</td><td>150회</td><td>5,700,000 / 11,400,000 / 17,100,000</td><td>1·2·3구좌</td></tr>
+<tr><td><a href="#goodlife">굿라이프헬스케어</a></td><td>더좋은라이프</td><td>39,000 → 25,500</td><td>180회</td><td>5,400,000 (1구좌)</td><td>1·2·3구좌</td></tr>
+<tr><td><a href="#alllife">TY올라이프케어</a></td><td>TY라이프</td><td>35,000 / 70,000</td><td>150회</td><td>5,250,000 / 10,500,000</td><td>1·2구좌</td></tr>
+<tr><td><a href="#brain">TY올라이프 브레인</a></td><td>TY라이프</td><td>35,000 / 70,000</td><td>150회</td><td>5,250,000 / 10,500,000</td><td>1·2구좌</td></tr>
+<tr><td><a href="#medikohlen">TY메디콜렌</a></td><td>TY라이프</td><td>카드 260만 + 라이프 310만</td><td>150회</td><td>5,700,000</td><td>단일</td></tr>
+<tr><td><a href="#suncruise">TY썬크루즈</a></td><td>TY라이프</td><td>48,000</td><td>140회</td><td>6,720,000</td><td>기본 구성</td></tr>
+<tr><td><a href="#golf">해외 골프여행</a></td><td>트래블뱅크</td><td>50,500 → 26,000</td><td>172회</td><td>5,648,000</td><td>기본 구성</td></tr>
+<tr><td><a href="#parkgolf">해외 파크골프여행</a></td><td>트래블뱅크</td><td>50,500 → 26,000</td><td>172회</td><td>5,648,000</td><td>기본 구성</td></tr>
+<tr><td><a href="#graphene">DY라이프 그래핀</a></td><td>트래블뱅크</td><td>58,000 → 28,000</td><td>150회</td><td>5,280,000</td><td>기본 구성</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+
+<section class="sec" id="sec-appliance">
+  <div class="banner"><img src="img/sec_appliance.jpg" alt="가전 · 라이프" loading="lazy" /></div>
+  <div class="sec-head"><span class="sec-no">01</span><h2>가전 · 라이프</h2><p>선택 가전형 결합상품</p></div>
+  
+<article class="prod" id="special">
+  <div class="prod-head">
+    <div class="tags"><span class="t-brand">TY라이프</span><span class="t-refund">100% 만기환급</span><span class="t-num">01</span></div>
+    <h3>TY 스페셜 라이프 케어 라이트</h3>
+    <p class="lead">프리미엄 가전 + 라이프 전환서비스(택1) + TY헬스케어 · 1·2·3구좌 선택</p>
+  </div>
+  <dl class="kpis"><div><dt>월 납입금 (1구좌)</dt><dd>38,000<small>원</small></dd><p class="ksub">150회 기준</p></div><div><dt>납입 횟수</dt><dd>150<small>회</small></dd><p class="ksub">가전 할부 60개월</p></div><div><dt>총 납입금</dt><dd>5,700,000<small>원</small></dd><p class="ksub">2구좌 1,140만 · 3구좌 1,710만</p></div></dl>
+  <div class="units"><div class="unit"><span class="u-g">1구좌</span><span class="u-m">38,000원</span><span class="u-t">총 5,700,000원</span><span class="u-n">신규 선택 구성: 다이슨 에어랩</span></div><div class="unit"><span class="u-g">2구좌</span><span class="u-m">76,000원</span><span class="u-t">총 11,400,000원</span><span class="u-n">신규 선택 구성: 다이슨 에어랩 + 공기청정기</span></div><div class="unit"><span class="u-g">3구좌</span><span class="u-m">114,000원</span><span class="u-t">총 17,100,000원</span><span class="u-n">선택 구좌별 프리미엄 가전 + 라이프 전환서비스(택1) + TY헬스케어</span></div></div>
+  <div class="chips"><span>라이프 전환서비스 택1</span><span>TY헬스케어</span><span>LG헬로비전 가전할부</span></div>
+  <div class="tabs" role="tablist" aria-label="구좌별 선택 가전">
+<button type="button" class="tab" role="tab" id="sp-tab-0" aria-controls="sp-panel-0" aria-selected="true" data-tab>1구좌 <small>19종</small></button>
+<button type="button" class="tab" role="tab" id="sp-tab-1" aria-controls="sp-panel-1" aria-selected="false" data-tab>2구좌 <small>27종</small></button>
+<button type="button" class="tab" role="tab" id="sp-tab-2" aria-controls="sp-panel-2" aria-selected="false" data-tab>3구좌 <small>18종</small></button>
+</div>
+<div class="panel active" role="tabpanel" id="sp-panel-0" aria-labelledby="sp-tab-0">
+<div class="appl-grid">
+<div class="appl"><i style="background:var(--gold)"></i><span>다이슨 에어랩 (신규 선택 구성)</span></div>
+<div class="appl"><i style="background:var(--gold)"></i><span>다이슨 에어랩 오리진 플러스</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 김치플러스 뚜껑형221L</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 휘센 오브제컬렉션 제습기 25L</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>스마트카라 블레이드X 그라나이트 라이트베이지</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 냉장고 306L 리파인드 이녹스</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 AI 통버블 세탁기 19kg 화이트</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 건조기 9kg 화이트</span></div>
+<div class="appl"><i style="background:#7dd3fc"></i><span>브람스 릴렉스 베드 프리미엄 안마매트</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 휘센 벽걸이 에어컨 7평형</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 AI 무풍콤보 벽걸이 에어컨 7평형</span></div>
+<div class="appl"><i style="background:var(--gold)"></i><span>다이슨 슈퍼소닉 r 헤어드라이어</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>다이슨 V12s 디텍트 슬림 서브마린</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 퓨리케어360 공기청정기 플러스 1단+무빙휠</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>린클 그래비티W 음식물처리기</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>로보락 S8 pro plus+무선청소기 H60 Pro</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 UHD4K TV55인치 스탠드형</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>린클 그래비티 음식물처리기</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 냉동고200L</span></div>
+</div></div>
+<div class="panel" role="tabpanel" id="sp-panel-1" aria-labelledby="sp-tab-1">
+<div class="appl-grid">
+<div class="appl"><i style="background:var(--gold)"></i><span>다이슨 에어랩 + 공기청정기</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 비스포크 에어드레서 대용량5~9벌 클린화이트</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 스탠바이미2</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 UHD4K TV75인치 벽걸이·스탠드 선택</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 MiniLED65인치 TV+사운드바</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 트롬 오브제컬렉션 건조기19kg 화이트</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 트롬 오브제컬렉션 건조기19kg 스테인리스실버</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Bespoke AI 건조기20kg LCD+다이얼</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 비스포크 그랑데 건조기AI20kg 심플컨트롤 화이트</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 트롬 세탁기24kg 스테인리스실버</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Bespoke AI 세탁기24kg LCD+다이얼</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 디오스 AI 오브제컬렉션 양문형 냉장고832L</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 비스포크 에어드레서 대용량5~9벌 솝스톤차콜</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 양문형2도어852L 오토오픈도어 젠틀블랙</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 스타일러 오브제컬렉션 슈케어4켤레 에센스화이트</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 스타일러 오브제컬렉션 슈케어4켤레 에센스그라파이트</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 휘센 AI 오브제컬렉션 위너 싱글에어컨18평형</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 휘센 사계절 벽걸이에어컨13평형</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Q9000 19평형 스탠드에어컨</span></div>
+<div class="appl"><i style="background:var(--gold)"></i><span>다이슨 BP03+에어랩 오리진 패키지</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 디오스 오브제컬렉션 김치톡톡327L 프라임실버</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 비스포크 김치플러스3도어328L 에센셜화이트</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>브람스 안마의자 원더모션</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>브람스 안마의자 투트랙</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 코드제로 AI 오브제컬렉션 A9 흡입+스팀물걸레</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>로보락 S9 MaxV Ultra+무선청소기 H60</span></div>
+<div class="appl"><i style="background:var(--gold)"></i><span>셀리턴 플래티넘5세대 LED마스크</span></div>
+</div></div>
+<div class="panel" role="tabpanel" id="sp-panel-2" aria-labelledby="sp-tab-2">
+<div class="appl-grid">
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 비스포크 무풍클래식 홈멀티 에어컨17+6평형</span></div>
+<div class="appl"><i style="background:var(--gold)"></i><span>셀리턴 익스럭스 PEMF 전신 안마기</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 휘센 AI 오브제컬렉션 2in1 에어컨 18+6평형</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 트롬 오브제컬렉션 트윈워시 25+4kg 네이처 베이지</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 트롬 오브제컬렉션 트윈워시 25+4kg 네이처 그린</span></div>
+<div class="appl"><i style="background:#7dd3fc"></i><span>브람스 스윙봇 안마의자</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Mini LED 75인치 TV + 사운드바</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Crystal UHD 85인치 TV</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 트롬 오브제컬렉션 건조기 25kg 스페이스 블랙</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 트롬 오브제컬렉션 건조기 25kg 모던 스테인리스</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 비스포크 AI 김치플러스 490L</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 비스포크 AI 냉장고 902L 에센셜 다크메탈</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 비스포크 AI 냉장고 902L 새틴 화이트</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 비스포크 AI 냉장고 902L 상 : 에센셜 화이트, 하 : 에센셜 베이지</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 스타일러 오브제컬렉션 5벌+바지 1벌</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 디오스 노크온 냉장고 870L</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 그랑데 AI 세탁21kg + 건조20kg</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 디오스 김치톡톡 505L</span></div>
+</div></div>
+<p class="legend"><i style="background:var(--emerald)"></i>가전 <i style="background:var(--gold)"></i>뷰티 <i style="background:#7dd3fc"></i>리빙</p>
+  <details class="more"><summary><span>자세히 보기</span><i></i></summary><dl class="spec"><dt>납입 구조</dt><dd>1~60회 월 38,000원(가전 할부 35,000원 + 라이프 서비스 3,000원) → 61~150회 월 38,000원(라이프 서비스) · 1구좌 기준</dd><dt>가전</dt><dd>구좌별 선택 가전 1종 · 새 가전은 LG헬로비전 가전할부 계약으로 진행 (가전 할부 60개월)</dd><dt>전환서비스</dt><dd>라이프 전환서비스 1가지 선택 · 희망 서비스와 전환 범위는 상담 시 확인</dd><dt>TY헬스케어</dt><dd>평상시 케어: 본인 포함 직계가족 4명 / 치료지원: 1구좌당 합산 10회 (가입 6개월 후 암·뇌졸중·심근경색 최초 진단 기준)</dd><dt>제휴카드</dt><dd>롯데 LOCA X Special SE · LG헬로비전 제휴 — 가전할부 자동납부 등록 여부 확인 후 실적별 할인</dd><dt>환급 조건</dt><dd>전환서비스 미사용 시, 만기까지 납입한 금액 100% 환급 (약정 완납·약관 조건 충족 시)</dd></dl></details>
+  <a class="prod-cta" href="https://open.kakao.com/o/se1BCG3i" target="_blank" rel="noopener">이 상품 카톡으로 상담하기 <span>→</span></a>
+</article>
+<article class="prod" id="goodlife">
+  <div class="prod-head">
+    <div class="tags"><span class="t-brand">더좋은라이프</span><span class="t-refund">100% 만기환급</span><span class="t-num">02</span></div>
+    <h3>굿라이프헬스케어</h3>
+    <p class="lead">선택 가전 + KB헬스케어 15년 + 여행·웨딩·장례 전환서비스</p>
+  </div>
+  <dl class="kpis"><div><dt>월 납입금 (1구좌)</dt><dd>39,000<small>원</small></dd><p class="ksub">1~60회 · 61~180회 25,500원</p></div><div><dt>납입 횟수</dt><dd>180<small>회</small></dd><p class="ksub">60회 + 120회</p></div><div><dt>총 납입금</dt><dd>5,400,000<small>원</small></dd><p class="ksub">1구좌 기준</p></div></dl>
+  <div class="units"><div class="unit"><span class="u-g">1구좌</span><span class="u-m">1~60회 39,000원 → 61~180회 25,500원</span><span class="u-t">총 5,400,000원</span><span class="u-n">예: LG 코드제로 A5 흡입·물걸레</span></div><div class="unit"><span class="u-g">2구좌</span><span class="u-m">1~60회 78,000원 → 61~180회 51,000원</span><span class="u-t">총 10,800,000원</span><span class="u-n">예: 삼성 Bespoke AI 건조기 20kg · 2026 Mini LED TV 65인치</span></div><div class="unit"><span class="u-g">3구좌</span><span class="u-m">1~60회 117,000원 → 61~180회 76,500원</span><span class="u-t">총 16,200,000원</span><span class="u-n">예: 삼성 Bespoke AI 냉장고 4도어 905L</span></div></div>
+  <div class="chips"><span>KB헬스케어 15년</span><span>크루즈</span><span>골프</span><span>웨딩·예식</span><span>장지</span><span>장례</span></div>
+  <div class="promo"><b>진행 중 프로모션</b><span>신세계 · 이마트 · 코스트코 <strong>상품권 10만 원</strong> 선택</span><span>바디프랜드 <strong>카릭스로봇</strong> 3구좌 · 선착순 500대</span><small>공식 프로모션 페이지 기준 · 조건은 상담 시 확인</small></div><div class="tabs" role="tablist" aria-label="구좌별 선택 가전">
+<button type="button" class="tab" role="tab" id="gl-tab-0" aria-controls="gl-panel-0" aria-selected="true" data-tab>1구좌 <small>10종</small></button>
+<button type="button" class="tab" role="tab" id="gl-tab-1" aria-controls="gl-panel-1" aria-selected="false" data-tab>2구좌 <small>22종</small></button>
+<button type="button" class="tab" role="tab" id="gl-tab-2" aria-controls="gl-panel-2" aria-selected="false" data-tab>3구좌 <small>17종</small></button>
+</div>
+<div class="panel active" role="tabpanel" id="gl-panel-0" aria-labelledby="gl-tab-0">
+<div class="appl-grid">
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 코드제로 A5 흡입·물걸레</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 냉장고 410L 리파인드이녹스</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 통돌이 세탁기 17kg 2등급</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>쿠쿠 인스퓨어 대용량 공기청정기</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 일반냉장고 오브제컬렉션 335L 4등급</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 휘센 벽걸이 에어컨 6평형 화이트</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 AI 통버블 세탁기 19kg 화이트</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 건조기 9kg 화이트</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 냉동고 227L 냉동전용 화이트</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 벽걸이 에어컨 18.7㎡ 6평형</span></div>
+</div></div>
+<div class="panel" role="tabpanel" id="gl-panel-1" aria-labelledby="gl-tab-1">
+<div class="appl-grid">
+<div class="appl"><i style="background:#7dd3fc"></i><span>아츠아크 엘핀 소파 + 고급 스툴</span></div>
+<div class="appl"><i style="background:#7dd3fc"></i><span>아츠아크 트루아 소파 + 고급 스툴</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>쿠쿠 파워클론 로봇청소기 AI2</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>쿠쿠 리네이처 안마의자</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Infinite AI 공기청정기 100㎡</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 AI Q9000 스탠드 에어컨 17평형</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 2026 Mini LED TV 65인치 163cm</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 트롬 오브제컬렉션 건조기 19kg RG19WN</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Bespoke 양문형 냉장고 651L 코타화이트</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 양문형 냉장고 846L 오토오픈도어</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 양문형 냉장고 852L 오토오픈도어 젠틀블랙</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 퓨리케어 360˚ 공기청정기 플러스 AS191DWFR</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 벽걸이 냉난방기 7평형</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 트롬 세탁기 21kg 1등급 F21VDSKR</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 휘센 사계절 벽걸이에어컨 22.8㎡</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>바디프랜드 파밀레M 마사지소파</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>바디프랜드 파밀레S 마사지소파</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>바디프랜드 파밀레C 마사지소파 인디고</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>바디프랜드 파밀레C 마사지소파 베이지</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>바디프랜드 파밀레C 마사지소파 머스터드</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 트롬 세탁기 24kg 1등급 F24VDLPR</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG QNED AI 65인치 TV</span></div>
+</div></div>
+<div class="panel" role="tabpanel" id="gl-panel-2" aria-labelledby="gl-tab-2">
+<div class="appl-grid">
+<div class="appl"><i style="background:#7dd3fc"></i><span>아츠아크 아마레 카우치 소파</span></div>
+<div class="appl"><i style="background:#7dd3fc"></i><span>아츠아크 루베르 소파 + 고급 스툴</span></div>
+<div class="appl"><i style="background:#7dd3fc"></i><span>아츠아크 스터닝 카우치 소파</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>바디프랜드 카릭스로봇</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Bespoke AI 김치플러스 490L 에센셜화이트</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Bespoke AI 김치플러스 490L 에센셜다크메탈</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Bespoke AI 김치플러스 490L 에센셜베이지</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Bespoke AI 에어드레서 대용량 + 아로마시트</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Bespoke AI 세탁기·건조기 21/17kg + 상단 설치 키트</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 스탠바이미 2 + 전용 스피커 + 액세서리 4종</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Crystal UHD 85인치 TV + 2.0ch 사운드바</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>바디프랜드 레그넘로봇</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 스타일러 오브제컬렉션 NEW 5벌+바지1벌</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Bespoke AI 냉장고 4도어 905L 코타 화이트 RM70F90R2A</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Bespoke AI 냉장고 4도어 905L 에센셜 다크메탈 RM70F90R2D</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Bespoke AI 4도어 냉장고 905L</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG QNED AI 75인치 TV</span></div>
+</div></div>
+<p class="legend"><i style="background:var(--emerald)"></i>가전 <i style="background:var(--gold)"></i>뷰티 <i style="background:#7dd3fc"></i>리빙</p>
+  <details class="more"><summary><span>자세히 보기</span><i></i></summary><dl class="spec"><dt>납입 구성</dt><dd>1~60회 월 39,000원 = 가전 38,000원 + 상조 1,000원 · 61~180회 월 25,500원 (1구좌 기준) · 2·3구좌는 안내 납입표를 구좌 수로 합산한 금액</dd><dt>가전</dt><dd>선택 가전마다 필요한 구좌 수가 다릅니다 · 실제 모델·조합은 가입 시 확인</dd><dt>KB헬스케어</dt><dd>180회형 15년 · 본인·배우자·부모·자녀 중 구좌 수에 맞춰 대상자 지정 · 1구좌당 10점 이내 (서비스별 1점 또는 0.5점 차감)</dd><dt>KB헬스케어 주요 서비스</dt><dd>1:1 건강상담 · 건강검진 우대예약 · 대형병원 진료예약 · 방문간호·간병인·가사도우미(회당 4시간)·환자이송·차량 에스코트·심리상담</dd><dt>시작 조건</dt><dd>서비스 가입 3개월 경과 후 대상 중대질환 발병·확진 · 암·뇌혈관·심혈관질환 중 약정 범위</dd><dt>전환서비스</dt><dd>크루즈 · 골프 · 웨딩·예식 · 장지 · 장례 등 필요한 서비스를 상담 · 제공 항목과 추가 비용은 서비스별 확인</dd><dt>제휴카드</dt><dd>KB국민 스마트렌탈카드 월 최대 17,000원 / 롯데 LOCA X Special SE 월 최대 25,000원 (최대 60개월 · 전월 실적 조건)</dd></dl></details>
+  <a class="prod-cta" href="https://open.kakao.com/o/se1BCG3i" target="_blank" rel="noopener">이 상품 카톡으로 상담하기 <span>→</span></a>
+</article>
+</section>
+<section class="sec" id="sec-care">
+  <div class="banner"><img src="img/sec_care.jpg" alt="헬스케어" loading="lazy" /></div>
+  <div class="sec-head"><span class="sec-no">02</span><h2>헬스케어</h2><p>검사 · 케어 · 상담</p></div>
+  
+<article class="prod" id="alllife">
+  <div class="prod-head">
+    <div class="tags"><span class="t-brand">TY라이프</span><span class="t-refund">100% 만기환급</span><span class="t-num">03</span></div>
+    <h3>TY올라이프케어</h3>
+    <p class="lead">암 또는 뇌 건강 위험도 검사 + GC케어 헬스케어 + 생활제품</p>
+  </div>
+  <dl class="kpis"><div><dt>월 납입금 (1구좌)</dt><dd>35,000<small>원</small></dd><p class="ksub">150회 기준</p></div><div><dt>납입 횟수</dt><dd>150<small>회</small></dd><p class="ksub">1·2구좌 동일</p></div><div><dt>총 납입금</dt><dd>5,250,000<small>원</small></dd><p class="ksub">2구좌 10,500,000원</p></div></dl>
+  <div class="units"><div class="unit"><span class="u-g">1구좌</span><span class="u-m">35,000원</span><span class="u-t">총 5,250,000원</span><span class="u-n">디라이프 무선 청소기 또는 무이자 상품 · 치료지원 20회 · 신규 다이슨 에어랩</span></div><div class="unit"><span class="u-g">2구좌</span><span class="u-m">70,000원</span><span class="u-t">총 10,500,000원</span><span class="u-n">테라웨이브 G라인 · 치료지원 40회 · 신규 다이슨 에어랩 + 공기청정기</span></div></div>
+  <div class="chips"><span>암 위험도 검사</span><span>뇌 건강 위험도 검사</span><span>GC케어</span><span>크루즈</span><span>장례</span></div>
+  
+  <details class="more"><summary><span>자세히 보기</span><i></i></summary><dl class="spec"><dt>검사 선택</dt><dd>유전자+종양표지자 암검사 또는 유전자+알츠온 뇌 건강검사 중 1가지 선택 (두 검사가 모두 포함되지는 않습니다)</dd><dt>납입 구성</dt><dd>1구좌 렌탈 198만 원 + 라이프 327만 원 · 2구좌는 1구좌의 2배 구성</dd><dt>전환서비스</dt><dd>크루즈: 동남아 1구좌 기준 1명·발코니 객실 / 지중해 2구좌 기준 1명·내측 객실 · 왕복 항공권·기항지 관광 포함 (유류할증료·선상팁·항만세 별도) / 장례: 3일장 기준</dd><dt>GC케어 헬스케어</dt><dd>평상시 케어: 본인 + 직계가족 4인 · 치료지원: 지정 본인, 1구좌 20회 / 2구좌 40회 (가입 6개월 후 대상 질환 최초 진단)</dd><dt>주요 케어</dt><dd>간호사 병원 동반 · 간병인 · 가사도우미 · 정리수납 · 차량 에스코트 · 검진 우대 예약</dd><dt>제휴카드</dt><dd>KB국민 스마트렌탈카드 월 최대 17,000원 / 롯데 LOCA X Special SE 월 최대 25,000원 (최대 60개월)</dd></dl></details>
+  <a class="prod-cta" href="https://open.kakao.com/o/se1BCG3i" target="_blank" rel="noopener">이 상품 카톡으로 상담하기 <span>→</span></a>
+</article>
+<article class="prod" id="brain">
+  <div class="prod-head">
+    <div class="tags"><span class="t-brand">TY라이프</span><span class="t-refund">100% 만기환급</span><span class="t-num">04</span></div>
+    <h3>TY올라이프 브레인</h3>
+    <p class="lead">암 또는 뇌 건강 위험도 검사 + 1:1 뉴로케어 (뇌파 측정 · 뉴로피드백 체험)</p>
+  </div>
+  <dl class="kpis"><div><dt>월 납입금 (1구좌)</dt><dd>35,000<small>원</small></dd><p class="ksub">2구좌 70,000원</p></div><div><dt>납입 횟수</dt><dd>150<small>회</small></dd><p class="ksub">1·2구좌 동일</p></div><div><dt>총 납입금</dt><dd>5,250,000<small>원</small></dd><p class="ksub">2구좌 10,500,000원</p></div></dl>
+  <div class="units"><div class="unit"><span class="u-g">1구좌</span><span class="u-m">35,000원</span><span class="u-t">총 5,250,000원</span><span class="u-n">디라이프 무선 청소기 또는 무이자 상품 · 치료지원 합산 20회</span></div><div class="unit"><span class="u-g">2구좌</span><span class="u-m">70,000원</span><span class="u-t">총 10,500,000원</span><span class="u-n">테라웨이브 G라인 · 치료지원 합산 40회</span></div></div>
+  <div class="chips"><span>암 위험도 검사</span><span>뇌 건강 위험도 검사</span><span>뉴로케어</span><span>크루즈</span><span>장례</span></div>
+  
+  <details class="more"><summary><span>자세히 보기</span><i></i></summary><dl class="spec"><dt>검사</dt><dd>암 위험도 검사(유전자 + 종양표지자) 또는 뇌 건강 위험도 검사(유전자 + 알츠온) 중 1가지 선택 · 어느 쪽을 선택해도 뉴로케어 포함</dd><dt>뉴로케어</dt><dd>뇌파 측정(뉴로하모니 S26) → 1:1 상담 → 맞춤 뉴로피드백 훈련 체험 · 약 60~120분 · 정기 재분석은 별도 비용</dd><dt>납입 구성</dt><dd>1구좌 1~60회 렌탈료 33,000원 + 라이프 서비스 2,000원 / 61~150회 라이프 서비스 35,000원 · 1·2구좌 모두 렌탈 또는 카드 무이자 선택 가능</dd><dt>전환서비스</dt><dd>크루즈: 동남아·아시아 4박 6일, 1인 기준 · 왕복 항공료·2인 1실 내측 객실·선내 식사·기항지 관광 포함 (유류할증료·부두 비용·선상 팁 별도) / 장례: 3일장 기준</dd><dt>참고</dt><dd>검사 결과는 건강관리를 위한 참고 자료이며 질환 여부는 의료진 진료로 확인합니다</dd></dl></details>
+  <a class="prod-cta" href="https://open.kakao.com/o/se1BCG3i" target="_blank" rel="noopener">이 상품 카톡으로 상담하기 <span>→</span></a>
+</article>
+<article class="prod" id="medikohlen">
+  <div class="prod-head">
+    <div class="tags"><span class="t-brand">TY라이프</span><span class="t-refund">100% 만기환급</span><span class="t-num">05</span></div>
+    <h3>TY메디콜렌</h3>
+    <p class="lead">콜렌 프리미엄 온열매트 + GC케어 헬스케어</p>
+  </div>
+  <dl class="kpis"><div><dt>매트 카드 결제</dt><dd>260만<small>원</small></dd><p class="ksub">일시불 · 카드 할부</p></div><div><dt>라이프서비스</dt><dd>310만<small>원</small></dd><p class="ksub">150회 납입</p></div><div><dt>총 상품금액</dt><dd>570만<small>원</small></dd><p class="ksub">150회 완납 후 미사용 시 100% 환급</p></div></dl>
+  
+  <div class="chips"><span>GC케어</span><span>크루즈</span><span>장례</span></div>
+  
+  <details class="more"><summary><span>자세히 보기</span><i></i></summary><dl class="spec"><dt>라이프서비스 회차</dt><dd>1~36회 월 3,000원 · 37~149회 월 26,400원 · 150회 8,800원</dd><dt>매트 카드 결제</dt><dd>일시불 2,600,000원 · 12개월 월 216,667원 · 24개월 월 108,334원 · 36개월 월 72,223원 · 48개월 월 54,167원(신한 슬림할부)</dd><dt>무이자 기간</dt><dd>신한·KB국민·현대·롯데 12·24·36개월 / 하나·농협·삼성·우리 12·24개월 / BC 12개월 (카드사 적용 조건 확인)</dd><dt>36개월 예시</dt><dd>1~36회 약 75,223원(카드 72,223원 + 라이프 3,000원) → 37~149회 26,400원 → 150회 8,800원</dd><dt>GC케어 헬스케어</dt><dd>평상시 케어: 본인 + 직계가족 4인 / 치료지원·추가지원: 본인만</dd><dt>전환서비스</dt><dd>크루즈: 동남아 1구좌 1명 발코니 객실 / 지중해 2구좌 1명 내측 객실 (유류할증료·선상 팁·항만세 별도) · 장례</dd><dt>참고</dt><dd>콜렌 직접판매(방판) 단품과는 다른 결합상품입니다</dd></dl></details>
+  <a class="prod-cta" href="https://open.kakao.com/o/se1BCG3i" target="_blank" rel="noopener">이 상품 카톡으로 상담하기 <span>→</span></a>
+</article>
+</section>
+<section class="sec" id="sec-travel">
+  <div class="banner"><img src="img/sec_travel.jpg" alt="여행" loading="lazy" /></div>
+  <div class="sec-head"><span class="sec-no">03</span><h2>여행</h2><p>크루즈 · 골프 · 롱스테이</p></div>
+  
+<article class="prod" id="golf">
+  <div class="prod-head">
+    <div class="tags"><span class="t-brand">트래블뱅크</span><span class="t-refund">100% 만기환급</span><span class="t-num">07</span></div>
+    <h3>트래블뱅크 · 해외 골프여행</h3>
+    <p class="lead">DY라이프버디 — 해외 골프여행 + 10년 헬스케어</p>
+  </div>
+  <dl class="kpis"><div><dt>월 납입금</dt><dd>50,500→26,000<small>원</small></dd><p class="ksub">1~48회 50,500 · 49~172회 26,000</p></div><div><dt>납입 횟수</dt><dd>172<small>회</small></dd><p class="ksub">48회 + 124회</p></div><div><dt>총 납입금</dt><dd>5,648,000<small>원</small></dd><p class="ksub">172회 기준</p></div></dl>
+  
+  <div class="chips"><span>해외 골프·파크골프</span><span>크루즈</span><span>어학캠프</span><span>롱스테이</span><span>AAI헬스케어 10년</span></div>
+  
+  <details class="more"><summary><span>자세히 보기</span><i></i></summary><dl class="spec"><dt>납입 안내</dt><dd>1~48회 월 50,500원 · 49~172회 월 26,000원 · 총 172회 5,648,000원</dd><dt>여행</dt><dd>태국·일본·제주 등 제휴 지역 · 호텔·식사·라운딩·차량 포함 여부는 여행별 일정표 기준 (항공료·주말·휴일 추가 요금·현지 비용 별도)</dd><dt>전환서비스</dt><dd>크루즈 · 영어캠프·어학연수 · 롱스테이(태국 파타야·라용, 필리핀 세부 등) — 계약 내 선택 전환</dd><dt>헬스케어 (AAI)</dt><dd>기본 케어 10년 (가입 다음 달 5일부터) · 본인·배우자·자녀·양가 부모 · 24시간 의료진 건강상담·진료예약 대행·검진 우대예약</dd><dt>질병케어</dt><dd>가입 180일 후 중대질환 진단 시 · 진단일부터 5년 · 간병인 포함 합산 총 10회 (간병인 1회 24시간 · 가사도우미 1회 4시간)</dd><dt>카드</dt><dd>신한카드 48개월 슬림할부 — 결합상품 240만 원, 1~4회차 유이자·5~48회차 무이자 (초기 이자는 고객 조건에 따라 별도)</dd><dt>환급 조건</dt><dd>전환서비스를 이용하지 않고 만기까지 완납한 뒤 다음 달 해지 시 납입금 100% 환급 (별도 여행 경비 제외)</dd></dl></details>
+  <a class="prod-cta" href="https://open.kakao.com/o/se1BCG3i" target="_blank" rel="noopener">이 상품 카톡으로 상담하기 <span>→</span></a>
+</article>
+<article class="prod" id="parkgolf">
+  <div class="prod-head">
+    <div class="tags"><span class="t-brand">트래블뱅크</span><span class="t-refund">100% 만기환급</span><span class="t-num">08</span></div>
+    <h3>트래블뱅크 · 해외파크골프여행</h3>
+    <p class="lead">DY라이프버디 — 해외 파크골프여행 + 10년 헬스케어</p>
+  </div>
+  <dl class="kpis"><div><dt>월 납입금</dt><dd>50,500→26,000<small>원</small></dd><p class="ksub">1~48회 50,500 · 49~172회 26,000</p></div><div><dt>납입 횟수</dt><dd>172<small>회</small></dd><p class="ksub">48회 + 124회</p></div><div><dt>총 납입금</dt><dd>5,648,000<small>원</small></dd><p class="ksub">172회 기준</p></div></dl>
+  
+  <div class="chips"><span>해외 골프·파크골프</span><span>크루즈</span><span>어학캠프</span><span>롱스테이</span><span>AAI헬스케어 10년</span></div>
+  
+  <details class="more"><summary><span>자세히 보기</span><i></i></summary><dl class="spec"><dt>납입 안내</dt><dd>1~48회 월 50,500원 · 49~172회 월 26,000원 · 총 172회 5,648,000원</dd><dt>여행</dt><dd>태국·일본·제주 등 제휴 지역 · 호텔·식사·라운딩·차량 포함 여부는 여행별 일정표 기준 (항공료·주말·휴일 추가 요금·현지 비용 별도)</dd><dt>전환서비스</dt><dd>크루즈 · 영어캠프·어학연수 · 롱스테이(태국 파타야·라용, 필리핀 세부 등) — 계약 내 선택 전환</dd><dt>헬스케어 (AAI)</dt><dd>기본 케어 10년 (가입 다음 달 5일부터) · 본인·배우자·자녀·양가 부모 · 24시간 의료진 건강상담·진료예약 대행·검진 우대예약</dd><dt>질병케어</dt><dd>가입 180일 후 중대질환 진단 시 · 진단일부터 5년 · 간병인 포함 합산 총 10회 (간병인 1회 24시간 · 가사도우미 1회 4시간)</dd><dt>카드</dt><dd>신한카드 48개월 슬림할부 — 결합상품 240만 원, 1~4회차 유이자·5~48회차 무이자 (초기 이자는 고객 조건에 따라 별도)</dd><dt>환급 조건</dt><dd>전환서비스를 이용하지 않고 만기까지 완납한 뒤 다음 달 해지 시 납입금 100% 환급 (별도 여행 경비 제외)</dd></dl></details>
+  <a class="prod-cta" href="https://open.kakao.com/o/se1BCG3i" target="_blank" rel="noopener">이 상품 카톡으로 상담하기 <span>→</span></a>
+</article>
+<article class="prod" id="suncruise">
+  <div class="prod-head">
+    <div class="tags"><span class="t-brand">TY라이프</span><span class="t-refund">100% 만기환급</span><span class="t-num">06</span></div>
+    <h3>TY썬크루즈</h3>
+    <p class="lead">가전 제공 + 크루즈 여행 선지원 + 헬스케어</p>
+  </div>
+  <dl class="kpis"><div><dt>월 납입금</dt><dd>48,000<small>원</small></dd><p class="ksub">140회 기준</p></div><div><dt>납입 횟수</dt><dd>140<small>회</small></dd><p class="ksub">가전 할부 60개월</p></div><div><dt>총 납입금</dt><dd>6,720,000<small>원</small></dd><p class="ksub">가전 210만 + 크루즈 462만</p></div></dl>
+  
+  <div class="chips"><span>크루즈 선지원</span><span>가전 제공</span><span>TY헬스케어</span></div>
+  
+  <details class="more"><summary><span>자세히 보기</span><i></i></summary><dl class="spec"><dt>납입 구성</dt><dd>1~60회 월 48,000원(가전 할부금 35,000원 + 크루즈 여행서비스 13,000원) → 61~140회 월 48,000원(크루즈 여행서비스)</dd><dt>가전</dt><dd>TV·냉장고·세탁기 등 프리미엄 가전 제공 (구좌·운영 기준에 따라) · 신규 다이슨 선택 구성: 1구좌 에어랩 / 2구좌 에어랩 + 공기청정기</dd><dt>여행 선지원</dt><dd>12회 이상 CMS 납입 후 신청 가능 (최근 6회 연체·미납 없어야) · 여행 후 잔여금은 48회 납부</dd><dt>여행 지역</dt><dd>동부 지중해 · 서부 지중해 · 알래스카 · 동북아 · 동남아 (기본 객실 내측 선실 · 아시아 4박 / 지중해·알래스카 7박 기준)</dd><dt>포함</dt><dd>왕복 항공료 · 여행자보험 · 가이드/인솔자 · 크루즈 선실 · 선내 식사 · 기본 부대시설·프로그램 · 기항지 관광과 식사</dd><dt>별도</dt><dd>유류할증료 · 항만세 및 부대비용 · 환율 추가분 · 선내 유료시설 · 개인경비 · 선상팁</dd><dt>가전대금 카드 무이자</dt><dd>1구좌 2,100,000원 · 2구좌 4,200,000원 · 3구좌 6,300,000원 · 최대 36개월 (실제 적용은 카드사 확인)</dd><dt>TY헬스케어</dt><dd>DKI테크놀로지 위탁 운영 · 평상시 케어 본인 포함 직계가족 4명 · 치료지원 1구좌당 총 10회 (가입 6개월 후 암·뇌졸중·심근경색 최초 진단)</dd><dt>환급 조건</dt><dd>약정 납입금 완납 후 크루즈 미이용 시 익월 총 상품금액 100% 환급</dd></dl></details>
+  <a class="prod-cta" href="https://open.kakao.com/o/se1BCG3i" target="_blank" rel="noopener">이 상품 카톡으로 상담하기 <span>→</span></a>
+</article>
+</section>
+<section class="sec" id="sec-living">
+  <div class="banner"><img src="img/sec_living.jpg" alt="침구 · 온열매트" loading="lazy" /></div>
+  <div class="sec-head"><span class="sec-no">04</span><h2>침구 · 온열매트</h2><p>그래핀 침구 · 콜렌 매트</p></div>
+  
+<article class="prod" id="graphene">
+  <div class="prod-head">
+    <div class="tags"><span class="t-brand">트래블뱅크</span><span class="t-refund">100% 만기환급</span><span class="t-num">09</span></div>
+    <h3>DY라이프 그래핀</h3>
+    <p class="lead">그래핀 에어리스 침구세트 + 10년 헬스케어 (그래핀텍스 침구 결합상품)</p>
+  </div>
+  <dl class="kpis"><div><dt>월 납입금</dt><dd>58,000→28,000<small>원</small></dd><p class="ksub">1~36회 58,000 · 37~150회 28,000</p></div><div><dt>납입 횟수</dt><dd>150<small>회</small></dd><p class="ksub">36회 + 114회</p></div><div><dt>총 납입금</dt><dd>5,280,000<small>원</small></dd><p class="ksub">150회 기준</p></div></dl>
+  
+  <div class="chips"><span>크루즈</span><span>해외 롱스테이</span><span>어학캠프</span><span>AAI헬스케어 10년</span></div>
+  
+  <details class="more"><summary><span>자세히 보기</span><i></i></summary><dl class="spec"><dt>납입 구성</dt><dd>1~36회 월 58,000원(카드 결합금 55,000원 + 라이프 서비스 3,000원) → 37~150회 월 28,000원(라이프 서비스)</dd><dt>카드 무이자</dt><dd>결합금 198만 원 · 카드 36개월 무이자 (신한·KB국민·현대·하나·롯데 · 결제일 카드사 조건 확인)</dd><dt>침구 구성</dt><dd>에어리스 이불(그래핀 마이크로화이버 겉감 + 에어로겔 솜) · 패드(7온스, 네 모서리 밴드, S 120×210 / K 180×210 cm) · 베개커버(L 50×70 cm)</dd><dt>전환서비스</dt><dd>크루즈(동남아 4박 6일 / 동북아 4박 5일 예시) · 해외 롱스테이 · 어학캠프 중 선택 전환</dd><dt>AAI헬스케어</dt><dd>가입 다음 달 5일부터 10년 · 본인·배우자·자녀·양가 부모 · 24시간 의료진 건강상담(02-3449-3581)</dd><dt>주요 케어</dt><dd>간호사 진료 동행 · 차량 에스코트 · 케어스테이 · 병원 동행 매니저 · 간병인/가사도우미 · 심리상담 · 병원 간 이송 · 재가 요양보호사 · 방문 재활운동 · 케어 식단</dd><dt>질병케어</dt><dd>가입 180일 후 약관상 중대질환 진단 시 계약자·직계가족 · 진단일부터 5년 · 10종 합산 총 10회</dd><dt>서류</dt><dd>상품 안내 PPT 29쪽 · 신청서(2026.12.28 개정) — 상담 시 제공</dd></dl></details>
+  <a class="prod-cta" href="https://open.kakao.com/o/se1BCG3i" target="_blank" rel="noopener">이 상품 카톡으로 상담하기 <span>→</span></a>
+</article>
+<article class="prod" id="kohlen">
+  <div class="prod-head">
+    <div class="tags"><span class="t-brand">콜렌</span><span class="t-refund">직접판매 · 단품</span><span class="t-num">10</span></div>
+    <h3>콜렌 온열매트 4종</h3>
+    <p class="lead">섬유 소재 콜렌 발열체 · 전기열선 없는 프리미엄 온열매트</p>
+  </div>
+  
+  
+  <div class="chips"><span>섬유 콜렌 발열체</span><span>AC 220V / 60Hz</span><span>온도 25~50℃</span><span>AS 1년</span></div>
+  <div class="kohlen-wrap"><table class="ktbl"><thead><tr><th>모델</th><th>규격</th><th>소비전력</th><th>정상가</th></tr></thead><tbody><tr><td>콜렌 프리미엄 블랙 2인용</td><td>150 × 200 cm</td><td>390W</td><td><b>3,880,000원</b></td></tr><tr><td>콜렌 프리미엄 블랙 1인용</td><td>100 × 200 cm</td><td>250W</td><td><b>3,480,000원</b></td></tr><tr><td>콜렌 휴대용 온열매트</td><td>50 × 150 cm</td><td>140W</td><td><b>2,180,000원</b></td></tr><tr><td>콜렌 반려동물 온열매트</td><td>50 × 80 cm</td><td>60W</td><td><b>2,680,000원</b></td></tr></tbody></table><p class="knote">반려동물용 원목하우스 비용 별도 · 정상가 기준, 최종 금액은 상담 시 확인</p></div>
+  <details class="more"><summary><span>자세히 보기</span><i></i></summary><dl class="spec"><dt>공통 사양</dt><dd>섬유 소재 콜렌 발열체 · 정격 AC 220V / 60Hz · 온도 범위 25~50℃ (±5℃) · 제조사 주식회사 자운 · 제조국 대한민국</dd><dt>A/S</dt><dd>1년 (이후 상태에 따라 별도 비용) · A/S 문의 1588-3708 평일 09:00~17:00</dd><dt>구매</dt><dd>현금 또는 카드 구매 · 모델별 할인 견적과 배송·설치비는 상담 시 확인</dd><dt>참고</dt><dd>온열 기능은 질병 치료 효과의 근거가 되지 않습니다 · TY메디콜렌은 매트와 헬스케어를 묶은 별도 결합상품입니다</dd></dl></details>
+  <a class="prod-cta" href="https://open.kakao.com/o/se1BCG3i" target="_blank" rel="noopener">이 상품 카톡으로 상담하기 <span>→</span></a>
+</article>
+</section>
+
+  <section class="notes" aria-label="안내 사항">
+    <b>꼭 확인하세요</b>
+    <ul>
+      <li>모든 금액은 공식 상품 안내 기준이며, 최종 조건·금액은 계약 전 상담 시 확인해 주세요.</li>
+      <li>만기 100% 환급은 전환서비스(라이프서비스)를 사용하지 않고 약정 납입을 완납한 경우 등 약관 조건을 충족할 때 적용됩니다.</li>
+      <li>중도 해지 시 해약환급금은 달라지며, 배송·설치비·교환·반품 조건은 상품별로 확인이 필요합니다.</li>
+    </ul>
+  </section>
+
+  <section class="final">
+    <h2>내게 맞는 상품이 궁금하다면</h2>
+    <p>구좌·가전 선택·전환서비스까지 카카오톡으로 편하게 문의하세요.</p>
+    <a class="btn btn-kakao" href="https://open.kakao.com/o/se1BCG3i" target="_blank" rel="noopener">카카오톡 오픈채팅 상담</a>
+  </section>
+
+  <footer>
+    꿈잇다 GA · 상품 안내<br/>
+    본 페이지는 상품 정보 안내용이며, 세부 조건은 상담 시 확인해 주세요.
+  </footer>
+</main>
+
+<div class="bottom-bar">
+  <a href="https://open.kakao.com/o/se1BCG3i" target="_blank" rel="noopener">카카오톡 오픈채팅 상담</a>
+</div>
+
+<script>
+document.querySelectorAll('[data-tab]').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var list=btn.closest('.tabs');
+    var wrap=list.parentElement;
+    list.querySelectorAll('[data-tab]').forEach(function(b){b.setAttribute('aria-selected','false');});
+    btn.setAttribute('aria-selected','true');
+    var panels=wrap.querySelectorAll(':scope > .panel');
+    panels.forEach(function(p){p.classList.remove('active');});
+    var target=document.getElementById(btn.getAttribute('aria-controls'));
+    if(target){target.classList.add('active');}
+  });
+});
+</script>
+</body>
+</html>
