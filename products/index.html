@@ -58,6 +58,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .hero-img{border-radius:26px;overflow:hidden;border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.35);max-width:920px;margin:0 auto}
 .hero-img img{width:100%}
 .hero-copy{max-width:920px;margin:20px auto 0;padding:0 2px}
+.hero-text{min-width:0}
 .hero-copy h1{font-size:clamp(26px,5.6vw,40px);font-weight:800;letter-spacing:-.04em;line-height:1.22}
 .hero-copy h1 em{font-style:normal;color:var(--emerald)}
 .hero-copy p{margin-top:10px;color:var(--muted);font-size:15px}
@@ -75,15 +76,16 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .sec{margin-top:34px;scroll-margin-top:66px}
 .banner{border-radius:22px;overflow:hidden;border:1px solid var(--line);max-width:920px;margin:0 auto}
 .banner img{width:100%}
-.sec-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;max-width:920px;margin:16px auto 2px;padding:0 2px}
+.sec-head{display:flex;align-items:baseline;gap:8px 10px;flex-wrap:wrap;max-width:920px;margin:14px auto 0;padding:0 4px}
 .sec-no{font-size:12px;font-weight:800;color:var(--emerald);letter-spacing:.08em}
-.sec-head h2{font-size:clamp(20px,4.4vw,26px);font-weight:800;letter-spacing:-.03em}
-.sec-head p{width:100%;color:var(--muted-2);font-size:13.5px;margin-top:-2px}
+.sec-head h2{font-size:17px;font-weight:800;letter-spacing:-.03em}
+.sec-head p{color:var(--muted-2);font-size:13px}
 
 /* compare table */
 .compare{margin-top:26px;scroll-margin-top:66px}
 .sec-title{font-size:clamp(20px,4.4vw,26px);font-weight:800;letter-spacing:-.03em}
 .sec-sub{color:var(--muted);font-size:14px;margin-top:4px}
+.swipe{display:inline-block;margin-left:6px;font-size:11.5px;color:var(--muted-2);white-space:nowrap}
 .tbl-scroll{margin-top:12px;border:1px solid var(--line);border-radius:20px;overflow-x:auto;background:rgba(11,34,57,.72);-webkit-overflow-scrolling:touch}
 table.cmp{width:100%;min-width:720px;border-collapse:collapse;font-size:13px}
 table.cmp th,table.cmp td{padding:11px 12px;text-align:left;border-bottom:1px solid var(--line-soft);white-space:nowrap}
@@ -185,9 +187,9 @@ footer{max-width:920px;margin:26px auto 0;padding:18px 2px 30px;font-size:11.5px
 @media (min-width:720px){
   .wrap{padding:0 24px}
   .hero{padding-top:26px}
-  .hero-copy{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
-  .hero-copy h1{flex:1 1 420px}
-  .hero-cta{margin-top:0;flex:0 0 auto}
+  .hero-copy{display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
+  .hero-text{flex:1 1 auto}
+  .hero-cta{margin-top:0;flex:0 0 auto;flex-direction:column;align-items:stretch}
   .btn-kakao{flex:0 0 auto}
   .kpis>div{padding:16px 18px}
   .units{grid-template-columns:1fr}
@@ -214,7 +216,7 @@ footer{max-width:920px;margin:26px auto 0;padding:18px 2px 30px;font-size:11.5px
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="#top" aria-label="꿈잇다 GA 상품 안내">
-      <svg width='24' height='24' viewBox='0 0 24 24' aria-hidden='true'><rect width='24' height='24' rx='7' fill='%230a1b34'/><path d='M12 19c0-5 2.5-8.5 7.5-10-.8 5-3.3 8.3-7.5 10Z' fill='%2334d399'/><path d='M12 19c-2.4-4-5.6-6.5-8-7.5 1.7 4.2 4.2 6.7 8 7.5Z' fill='%23ecd292'/></svg>
+      <svg width='24' height='24' viewBox='0 0 24 24' aria-hidden='true'><rect width='24' height='24' rx='7' fill='#0a1b34'/><path d='M12 19c0-5 2.5-8.5 7.5-10-.8 5-3.3 8.3-7.5 10Z' fill='#34d399'/><path d='M12 19c-2.4-4-5.6-6.5-8-7.5 1.7 4.2 4.2 6.7 8 7.5Z' fill='#ecd292'/></svg>
       <b>꿈잇다 GA</b><small>상품 안내</small>
     </a>
     <a class="top-cta" href="https://open.kakao.com/o/se1BCG3i" target="_blank" rel="noopener">카톡 상담</a>
@@ -226,8 +228,10 @@ footer{max-width:920px;margin:26px auto 0;padding:18px 2px 30px;font-size:11.5px
   <section class="hero">
     <div class="hero-img"><img src="img/hero.jpg" alt="꿈잇다 GA 상품 안내 — 상품별 구좌·혜택 한눈에" /></div>
     <div class="hero-copy">
-      <h1>상품별 구좌와 혜택,<br/><em>한눈에</em> 보기</h1>
-      <p>가전 · 헬스케어 · 침구 · 온열매트 · 여행<br/>전환서비스 미사용 시 <b>만기 100% 환급</b></p>
+      <div class="hero-text">
+        <h1>상품별 구좌와 혜택,<br/><em>한눈에</em> 보기</h1>
+        <p>가전 · 헬스케어 · 침구 · 온열매트 · 여행<br/>전환서비스 미사용 시 <b>만기 100% 환급</b></p>
+      </div>
       <div class="hero-cta">
         <a class="btn btn-kakao" href="https://open.kakao.com/o/se1BCG3i" target="_blank" rel="noopener">카카오톡 오픈채팅 상담</a>
         <a class="btn btn-ghost" href="#compare">상품 비교 보기 ↓</a>
@@ -245,7 +249,7 @@ footer{max-width:920px;margin:26px auto 0;padding:18px 2px 30px;font-size:11.5px
 
   <section class="compare" id="compare">
     <h2 class="sec-title">한눈에 비교</h2>
-    <p class="sec-sub">상품별 월 납입금 · 납입 횟수 · 총 납입금 · 구좌</p>
+    <p class="sec-sub">상품별 월 납입금 · 납입 횟수 · 총 납입금 · 구좌 <span class="swipe">← 좌우로 밀어서 보기 →</span></p>
     <div class="tbl-scroll" tabindex="0" aria-label="상품 비교표 (좌우로 밀어서 보기)">
       <table class="cmp">
         <thead><tr><th>상품</th><th>브랜드</th><th>월 납입금 (원)</th><th>납입</th><th>총 납입금 (원)</th><th>구좌</th></tr></thead>
@@ -287,6 +291,14 @@ footer{max-width:920px;margin:26px auto 0;padding:18px 2px 30px;font-size:11.5px
 <div class="appl-grid">
 <div class="appl"><i style="background:var(--gold)"></i><span>다이슨 에어랩 (신규 선택 구성)</span></div>
 <div class="appl"><i style="background:var(--gold)"></i><span>다이슨 에어랩 오리진 플러스</span></div>
+<div class="appl"><i style="background:var(--gold)"></i><span>다이슨 슈퍼소닉 r 헤어드라이어</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>다이슨 V12s 디텍트 슬림 서브마린</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 퓨리케어360 공기청정기 플러스 1단+무빙휠</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>린클 그래비티W 음식물처리기</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>로보락 S8 pro plus+무선청소기 H60 Pro</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 UHD4K TV55인치 스탠드형</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>린클 그래비티 음식물처리기</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 냉동고200L</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>삼성 김치플러스 뚜껑형221L</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>LG 휘센 오브제컬렉션 제습기 25L</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>스마트카라 블레이드X 그라나이트 라이트베이지</span></div>
@@ -296,19 +308,19 @@ footer{max-width:920px;margin:26px auto 0;padding:18px 2px 30px;font-size:11.5px
 <div class="appl"><i style="background:#7dd3fc"></i><span>브람스 릴렉스 베드 프리미엄 안마매트</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>LG 휘센 벽걸이 에어컨 7평형</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>삼성 AI 무풍콤보 벽걸이 에어컨 7평형</span></div>
-<div class="appl"><i style="background:var(--gold)"></i><span>다이슨 슈퍼소닉 r 헤어드라이어</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>다이슨 V12s 디텍트 슬림 서브마린</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>LG 퓨리케어360 공기청정기 플러스 1단+무빙휠</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>린클 그래비티W 음식물처리기</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>로보락 S8 pro plus+무선청소기 H60 Pro</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 UHD4K TV55인치 스탠드형</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>린클 그래비티 음식물처리기</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>LG 냉동고200L</span></div>
 </div></div>
 <div class="panel" role="tabpanel" id="sp-panel-1" aria-labelledby="sp-tab-1">
 <div class="appl-grid">
 <div class="appl"><i style="background:var(--gold)"></i><span>다이슨 에어랩 + 공기청정기</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>삼성 비스포크 에어드레서 대용량5~9벌 클린화이트</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 비스포크 에어드레서 대용량5~9벌 솝스톤차콜</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 디오스 오브제컬렉션 김치톡톡327L 프라임실버</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 비스포크 김치플러스3도어328L 에센셜화이트</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>브람스 안마의자 원더모션</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>브람스 안마의자 투트랙</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 코드제로 AI 오브제컬렉션 A9 흡입+스팀물걸레</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>로보락 S9 MaxV Ultra+무선청소기 H60</span></div>
+<div class="appl"><i style="background:var(--gold)"></i><span>셀리턴 플래티넘5세대 LED마스크</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>LG 스탠바이미2</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>삼성 UHD4K TV75인치 벽걸이·스탠드 선택</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>삼성 MiniLED65인치 TV+사운드바</span></div>
@@ -319,7 +331,6 @@ footer{max-width:920px;margin:26px auto 0;padding:18px 2px 30px;font-size:11.5px
 <div class="appl"><i style="background:var(--emerald)"></i><span>LG 트롬 세탁기24kg 스테인리스실버</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Bespoke AI 세탁기24kg LCD+다이얼</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>LG 디오스 AI 오브제컬렉션 양문형 냉장고832L</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 비스포크 에어드레서 대용량5~9벌 솝스톤차콜</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>삼성 양문형2도어852L 오토오픈도어 젠틀블랙</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>LG 스타일러 오브제컬렉션 슈케어4켤레 에센스화이트</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>LG 스타일러 오브제컬렉션 슈케어4켤레 에센스그라파이트</span></div>
@@ -327,13 +338,6 @@ footer{max-width:920px;margin:26px auto 0;padding:18px 2px 30px;font-size:11.5px
 <div class="appl"><i style="background:var(--emerald)"></i><span>LG 휘센 사계절 벽걸이에어컨13평형</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Q9000 19평형 스탠드에어컨</span></div>
 <div class="appl"><i style="background:var(--gold)"></i><span>다이슨 BP03+에어랩 오리진 패키지</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>LG 디오스 오브제컬렉션 김치톡톡327L 프라임실버</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 비스포크 김치플러스3도어328L 에센셜화이트</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>브람스 안마의자 원더모션</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>브람스 안마의자 투트랙</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>LG 코드제로 AI 오브제컬렉션 A9 흡입+스팀물걸레</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>로보락 S9 MaxV Ultra+무선청소기 H60</span></div>
-<div class="appl"><i style="background:var(--gold)"></i><span>셀리턴 플래티넘5세대 LED마스크</span></div>
 </div></div>
 <div class="panel" role="tabpanel" id="sp-panel-2" aria-labelledby="sp-tab-2">
 <div class="appl-grid">
@@ -377,7 +381,6 @@ footer{max-width:920px;margin:26px auto 0;padding:18px 2px 30px;font-size:11.5px
 <div class="panel active" role="tabpanel" id="gl-panel-0" aria-labelledby="gl-tab-0">
 <div class="appl-grid">
 <div class="appl"><i style="background:var(--emerald)"></i><span>LG 코드제로 A5 흡입·물걸레</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 냉장고 410L 리파인드이녹스</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>LG 통돌이 세탁기 17kg 2등급</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>쿠쿠 인스퓨어 대용량 공기청정기</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>LG 일반냉장고 오브제컬렉션 335L 4등급</span></div>
@@ -386,11 +389,18 @@ footer{max-width:920px;margin:26px auto 0;padding:18px 2px 30px;font-size:11.5px
 <div class="appl"><i style="background:var(--emerald)"></i><span>삼성 건조기 9kg 화이트</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>삼성 냉동고 227L 냉동전용 화이트</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>삼성 벽걸이 에어컨 18.7㎡ 6평형</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 냉장고 410L 리파인드이녹스</span></div>
 </div></div>
 <div class="panel" role="tabpanel" id="gl-panel-1" aria-labelledby="gl-tab-1">
 <div class="appl-grid">
 <div class="appl"><i style="background:#7dd3fc"></i><span>아츠아크 엘핀 소파 + 고급 스툴</span></div>
 <div class="appl"><i style="background:#7dd3fc"></i><span>아츠아크 트루아 소파 + 고급 스툴</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>바디프랜드 파밀레M 마사지소파</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>바디프랜드 파밀레S 마사지소파</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>바디프랜드 파밀레C 마사지소파 인디고</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>바디프랜드 파밀레C 마사지소파 베이지</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>바디프랜드 파밀레C 마사지소파 머스터드</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 트롬 세탁기 24kg 1등급 F24VDLPR</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>쿠쿠 파워클론 로봇청소기 AI2</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>쿠쿠 리네이처 안마의자</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Infinite AI 공기청정기 100㎡</span></div>
@@ -404,12 +414,6 @@ footer{max-width:920px;margin:26px auto 0;padding:18px 2px 30px;font-size:11.5px
 <div class="appl"><i style="background:var(--emerald)"></i><span>삼성 벽걸이 냉난방기 7평형</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>LG 트롬 세탁기 21kg 1등급 F21VDSKR</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>LG 휘센 사계절 벽걸이에어컨 22.8㎡</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>바디프랜드 파밀레M 마사지소파</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>바디프랜드 파밀레S 마사지소파</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>바디프랜드 파밀레C 마사지소파 인디고</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>바디프랜드 파밀레C 마사지소파 베이지</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>바디프랜드 파밀레C 마사지소파 머스터드</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>LG 트롬 세탁기 24kg 1등급 F24VDLPR</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>LG QNED AI 65인치 TV</span></div>
 </div></div>
 <div class="panel" role="tabpanel" id="gl-panel-2" aria-labelledby="gl-tab-2">
@@ -418,6 +422,11 @@ footer{max-width:920px;margin:26px auto 0;padding:18px 2px 30px;font-size:11.5px
 <div class="appl"><i style="background:#7dd3fc"></i><span>아츠아크 루베르 소파 + 고급 스툴</span></div>
 <div class="appl"><i style="background:#7dd3fc"></i><span>아츠아크 스터닝 카우치 소파</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>바디프랜드 카릭스로봇</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>바디프랜드 레그넘로봇</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>LG 스타일러 오브제컬렉션 NEW 5벌+바지1벌</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Bespoke AI 냉장고 4도어 905L 코타 화이트 RM70F90R2A</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Bespoke AI 냉장고 4도어 905L 에센셜 다크메탈 RM70F90R2D</span></div>
+<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Bespoke AI 4도어 냉장고 905L</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Bespoke AI 김치플러스 490L 에센셜화이트</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Bespoke AI 김치플러스 490L 에센셜다크메탈</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Bespoke AI 김치플러스 490L 에센셜베이지</span></div>
@@ -425,11 +434,6 @@ footer{max-width:920px;margin:26px auto 0;padding:18px 2px 30px;font-size:11.5px
 <div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Bespoke AI 세탁기·건조기 21/17kg + 상단 설치 키트</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>LG 스탠바이미 2 + 전용 스피커 + 액세서리 4종</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Crystal UHD 85인치 TV + 2.0ch 사운드바</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>바디프랜드 레그넘로봇</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>LG 스타일러 오브제컬렉션 NEW 5벌+바지1벌</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Bespoke AI 냉장고 4도어 905L 코타 화이트 RM70F90R2A</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Bespoke AI 냉장고 4도어 905L 에센셜 다크메탈 RM70F90R2D</span></div>
-<div class="appl"><i style="background:var(--emerald)"></i><span>삼성 Bespoke AI 4도어 냉장고 905L</span></div>
 <div class="appl"><i style="background:var(--emerald)"></i><span>LG QNED AI 75인치 TV</span></div>
 </div></div>
 <p class="legend"><i style="background:var(--emerald)"></i>가전 <i style="background:var(--gold)"></i>뷰티 <i style="background:#7dd3fc"></i>리빙</p>
@@ -447,7 +451,7 @@ footer{max-width:920px;margin:26px auto 0;padding:18px 2px 30px;font-size:11.5px
     <h3>TY올라이프케어</h3>
     <p class="lead">암 또는 뇌 건강 위험도 검사 + GC케어 헬스케어 + 생활제품</p>
   </div>
-  <dl class="kpis"><div><dt>월 납입금 (1구좌)</dt><dd>35,000<small>원</small></dd><p class="ksub">150회 기준</p></div><div><dt>납입 횟수</dt><dd>150<small>회</small></dd><p class="ksub">1·2구좌 동일</p></div><div><dt>총 납입금</dt><dd>5,250,000<small>원</small></dd><p class="ksub">2구좌 10,500,000원</p></div></dl>
+  <dl class="kpis"><div><dt>월 납입금 (1구좌)</dt><dd>35,000<small>원</small></dd><p class="ksub">150회 기준</p></div><div><dt>납입 횟수</dt><dd>150<small>회</small></dd><p class="ksub">1·2구좌 동일</p></div><div><dt>총 납입금</dt><dd>5,250,000<small>원</small></dd><p class="ksub">2구좌 1,050만 원</p></div></dl>
   <div class="units"><div class="unit"><span class="u-g">1구좌</span><span class="u-m">35,000원</span><span class="u-t">총 5,250,000원</span><span class="u-n">디라이프 무선 청소기 또는 무이자 상품 · 치료지원 20회 · 신규 다이슨 에어랩</span></div><div class="unit"><span class="u-g">2구좌</span><span class="u-m">70,000원</span><span class="u-t">총 10,500,000원</span><span class="u-n">테라웨이브 G라인 · 치료지원 40회 · 신규 다이슨 에어랩 + 공기청정기</span></div></div>
   <div class="chips"><span>암 위험도 검사</span><span>뇌 건강 위험도 검사</span><span>GC케어</span><span>크루즈</span><span>장례</span></div>
   
@@ -460,7 +464,7 @@ footer{max-width:920px;margin:26px auto 0;padding:18px 2px 30px;font-size:11.5px
     <h3>TY올라이프 브레인</h3>
     <p class="lead">암 또는 뇌 건강 위험도 검사 + 1:1 뉴로케어 (뇌파 측정 · 뉴로피드백 체험)</p>
   </div>
-  <dl class="kpis"><div><dt>월 납입금 (1구좌)</dt><dd>35,000<small>원</small></dd><p class="ksub">2구좌 70,000원</p></div><div><dt>납입 횟수</dt><dd>150<small>회</small></dd><p class="ksub">1·2구좌 동일</p></div><div><dt>총 납입금</dt><dd>5,250,000<small>원</small></dd><p class="ksub">2구좌 10,500,000원</p></div></dl>
+  <dl class="kpis"><div><dt>월 납입금 (1구좌)</dt><dd>35,000<small>원</small></dd><p class="ksub">2구좌 70,000원</p></div><div><dt>납입 횟수</dt><dd>150<small>회</small></dd><p class="ksub">1·2구좌 동일</p></div><div><dt>총 납입금</dt><dd>5,250,000<small>원</small></dd><p class="ksub">2구좌 1,050만 원</p></div></dl>
   <div class="units"><div class="unit"><span class="u-g">1구좌</span><span class="u-m">35,000원</span><span class="u-t">총 5,250,000원</span><span class="u-n">디라이프 무선 청소기 또는 무이자 상품 · 치료지원 합산 20회</span></div><div class="unit"><span class="u-g">2구좌</span><span class="u-m">70,000원</span><span class="u-t">총 10,500,000원</span><span class="u-n">테라웨이브 G라인 · 치료지원 합산 40회</span></div></div>
   <div class="chips"><span>암 위험도 검사</span><span>뇌 건강 위험도 검사</span><span>뉴로케어</span><span>크루즈</span><span>장례</span></div>
   
